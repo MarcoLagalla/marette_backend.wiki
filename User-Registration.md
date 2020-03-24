@@ -1,5 +1,6 @@
 To create a new user and add it on the DB:
-`bash: curl -H 'Accept: application/json; indent=4' -u admin:password123 http://127.0.0.1:8000/users/
+```json
+bash: curl -H 'Accept: application/json; indent=4' -u admin:password123 http://127.0.0.1:8000/users/
 {
     "count": 2,
     "next": null,
@@ -13,9 +14,10 @@ To create a new user and add it on the DB:
         },
         {
             "email": "tom@example.com",
-            "groups": [                ],
+            "groups": [],
             "url": "http://127.0.0.1:8000/users/2/",
             "username": "tom"
         }
     ]
-}`
+}
+```
