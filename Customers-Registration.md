@@ -37,6 +37,8 @@ Return the complete list of all registered users, with all details except the pa
 ]
 ```
 
+Is performed by an admin, returns --> `HTTP_200_OK`, otherwise returns --> `HTTP_403_FORBIDDEN`
+
 ## POST
 ***
 Allows registering a new user.
@@ -59,3 +61,5 @@ Allows registering a new user.
         "cellphone_number": "+393458924567"
 }
 ```
+
+If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
