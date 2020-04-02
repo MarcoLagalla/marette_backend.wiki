@@ -4,7 +4,7 @@ Here the documentation for APIs, organized by Django Applications.
 
 # Users authentication
 ***
-* [Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Customers-Registration-or-List)
+* [Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Customers-Registration)
 * [Login](https://github.com/MarcoLagalla/marette_backend/wiki/Login)
 * [Logout](https://github.com/MarcoLagalla/marette_backend/wiki/Logout)
 
