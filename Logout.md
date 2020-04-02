@@ -14,7 +14,7 @@ Destroys the stored authentication token, this action has to be performed also b
 |-------|------|----------|--------|
 |Authorization| Header str | yes | yes |
 
-And returns --> `HTTP_200_OK`: 
+And returns --> `HTTP_200_OK`
 ```json
 {
     "logout": "user successfully logged out"
