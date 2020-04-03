@@ -51,7 +51,7 @@ Allows registering a new user.
 |`first_name`| string | no | no ||
 |`last_name`| string | no | no ||
 |`birth_date`| string_date | no | no ||
-|`cellphone_number`| numeric | no | yes ||
+|`cellphone_number`| numeric | yes | yes | valid phone number|
 
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
