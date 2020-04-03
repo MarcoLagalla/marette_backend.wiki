@@ -1,7 +1,7 @@
 | Name            | Customer Registration                    |
 |-----------------|------------------------------------------|
 | Description     |  Allow registering a new customer user   |
-| URL             |  _api/account/_                          |
+| URL             |  _api/account/customer_                  |
 | Allowed methods |  GET - POST                              |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (IsAdmin) - POST (AllowAny)         |
 
