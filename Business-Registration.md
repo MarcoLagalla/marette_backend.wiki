@@ -66,7 +66,7 @@ Allows registering a new business user.
 |`city`| string| yes | no ||
 |`address`| string| yes | no ||
 |`cap`| numeric | yes | no ||
-|`business_number`| numeric | no | yes ||
+|`business_number`| numeric | yes| yes | valid phone number |
 
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
