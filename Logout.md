@@ -3,7 +3,7 @@
 | Description     |  Performs logout and destroys Auth Token |
 | URL             |  _api/v1/account/logout_                 |
 | Allowed methods |  POST                                    |
-| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  unauthenticated |                             
+| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated |                             
 
 ## POST
 ***
