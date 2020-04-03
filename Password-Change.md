@@ -10,7 +10,7 @@
 
 ## PUT
 ***
-Allows authenticated to user to change his own password.
+It allows an authenticated user to change his own password.
 Destroys and renew the stored authentication token, this action has to be performed also by the client, updating the _auth_token_ cookie.
 
 | Field | Type | Required | Unique | Comments |
@@ -29,7 +29,7 @@ Destroys and renew the stored authentication token, this action has to be perfor
 ```
 
 `HTTP_403_FORBIDDEN`
-If auth token is missing.
+If the Auth Token is missing.
 ```json
 {
     "detail": "Authentication credentials were not provided."
