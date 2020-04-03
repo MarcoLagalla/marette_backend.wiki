@@ -9,7 +9,7 @@ Here the documentation for APIs, organized by Django Applications.
 * [Business Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Business-Registration)
 * [Login](https://github.com/MarcoLagalla/marette_backend/wiki/Login)
 * [Logout](https://github.com/MarcoLagalla/marette_backend/wiki/Logout)
-* Password Change
+* [Password Change](https://github.com/MarcoLagalla/marette_backend/wiki/Password-Change)
 * Password Reset
 * User Profile
 
