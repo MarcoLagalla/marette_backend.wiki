@@ -1,7 +1,7 @@
 | Name            | Customer Registration                    |
 |-----------------|------------------------------------------|
 | Description     |  Allow registering a new customer user   |
-| URL             |  _api/account/customer_                  |
+| URL             |  _api/v1/account/customer_               |
 | Allowed methods |  GET - POST                              |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (IsAdmin) - POST (AllowAny)         |
 
@@ -13,7 +13,7 @@ Needs HTTP GET (admin) Authorization Header, like:
 
 Return the complete list of all registered users, with all details except the password.
 ```json
-[
+{
     {
         "id": 1,
         "username": "dami95",
@@ -34,7 +34,7 @@ Return the complete list of all registered users, with all details except the pa
         "cellphone_number": "+393458926930"
         "is_superuser": true
     }
-]
+}
 ```
 
 Is performed by an admin, returns --> `HTTP_200_OK`, otherwise returns --> `HTTP_403_FORBIDDEN`
@@ -42,24 +42,16 @@ Is performed by an admin, returns --> `HTTP_200_OK`, otherwise returns --> `HTTP
 ## POST
 ***
 Allows registering a new user.
-| Field | Type | Required | Unique |
-|-------|------|----------|--------|
-|username| str | yes | yes |
-|email| str | yes | yes |
-|first_name| str | no | no |
-|last_name| str | no | no |
-|birth_date| date | no | no |
-|cellphone_number| numeric | no | yes |
+| Field | Type | Required | Unique | Comments |
+|-------|------|----------|--------|----------|
+|`username`| string | yes | yes ||
+|`email`| string | yes | yes | used for login|
+|`password`| string | yes | yes | equals to `password2`|
+|`password2`| string | yes | yes |  equals to `password`|
+|`first_name`| string | no | no ||
+|`last_name`| string | no | no ||
+|`birth_date`| string_date | no | no ||
+|`cellphone_number`| numeric | no | yes ||
 
-```json
-{
-        "username": "user",
-        "email": "prova@gmail.com",
-        "first_name": "Tonio",
-        "last_name": "Cartonio",
-        "birth_date": "1995-04-20",
-        "cellphone_number": "+393458924567"
-}
-```
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
