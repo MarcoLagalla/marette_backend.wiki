@@ -5,6 +5,9 @@
 | Allowed methods |  PUT                                         |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated |                             
 
+## Params:
+* `<int:id>` is the user's id as returned by [UserProfile](https://github.com/MarcoLagalla/marette_backend/wiki/UserProfile)
+
 ## PUT
 ***
 Allows authenticated to user to change his own password.
