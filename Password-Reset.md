@@ -1,5 +1,8 @@
 For Password Reset we have two endpoints
 
+  * [AskPasswordReset](#AskPasswordReset)
+  * [ConfirmPasswordReset](#ConfirmPasswordReset)
+
 # AskPasswordReset                              
 
 | Name            | AskPasswordReset                              |
