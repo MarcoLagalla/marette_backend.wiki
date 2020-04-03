@@ -11,6 +11,7 @@ Here the documentation for APIs, organized by Django Applications.
 * [Logout](https://github.com/MarcoLagalla/marette_backend/wiki/Logout)
 * [Password Change](https://github.com/MarcoLagalla/marette_backend/wiki/Password-Change)
 * Password Reset
+* [Account Activation](https://github.com/MarcoLagalla/marette_backend/wiki/Account-Activation)
 * User Profile
 
 # Restaurant
