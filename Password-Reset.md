@@ -11,7 +11,6 @@ For Password Reset we have two endpoints
 
 
 ## POST
-***
 Generate a one-time token that is sent to the email address specified during registration.
 
 | Field | Type | Required | Unique | Comments |
@@ -35,7 +34,6 @@ Generate a one-time token that is sent to the email address specified during reg
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  AllowAny|   
 
 ## POST
-***
 Provided the right reset token, allows setting a new password.
 
 | Field | Type | Required | Unique | Comments |
