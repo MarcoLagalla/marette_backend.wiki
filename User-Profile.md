@@ -10,6 +10,10 @@ Needs HTTP GET Authorization Token Header, like:
 
 `Authorization: Token 44d18cb0c6568336ba2dab512f5abfed319a1ef1`
 
+|Parameter | Type | Description |
+|----------|------|-------------|
+|`id`| int | valid user id |
+
 Returns the complete details list for the user profile that matches this token.
 So only the owner of the profile, or an admin, can retrieve the details.
 
