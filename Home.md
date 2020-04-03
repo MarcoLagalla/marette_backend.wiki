@@ -20,4 +20,4 @@ Here the documentation for APIs, organized by Django Applications.
 # Administration panel
 ***
 ## v1 API
-* [List Users](https://github.com/MarcoLagalla/marette_backend/wiki/List Users)
+* [List Users](https://github.com/MarcoLagalla/marette_backend/wiki/List-Users)
