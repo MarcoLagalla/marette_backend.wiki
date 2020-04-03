@@ -55,3 +55,14 @@ Allows registering a new user.
 
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
+
+When a user is created, returns also an Auth Token:
+
+```json
+{
+    "response": "successfully registered a new customer user",
+    "username": "pippo34",
+    "email": "prova@last.it",
+    "token": "3fdf5d982f82549023bce35c751920bb6a36174e"
+}
+```
