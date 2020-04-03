@@ -1,7 +1,7 @@
 | Name            | Password Change                              |
 |-----------------|----------------------------------------------|
 | Description     |  Change user's password and renew auth token |
-| URL             |  _api/v1/account/password/`<int:id>`_          |
+| URL             |  _api/v1/account/password/`<int:id>`/change_ |
 | Allowed methods |  PUT                                         |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated |                             
 
