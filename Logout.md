@@ -1,7 +1,7 @@
 | Name            | Users Logout                             |
 |-----------------|------------------------------------------|
 | Description     |  Performs logout and destroys Auth Token |
-| URL             |  _api/account/logout_                    |
+| URL             |  _api/v1/account/logout_                 |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  unauthenticated |                             
 
@@ -12,7 +12,7 @@ Destroys the stored authentication token, this action has to be performed also b
 
 | Field | Type | Required | Unique |
 |-------|------|----------|--------|
-|Authorization| Header str | yes | yes |
+|`Authorization`| Header str | yes | yes |
 
 And returns --> `HTTP_200_OK`
 ```json
