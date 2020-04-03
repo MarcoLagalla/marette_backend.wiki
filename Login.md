@@ -12,8 +12,8 @@ Creates and stores an authentication token that **has to be included** in every 
 
 | Field | Type | Required | Unique |Comments |
 |-------|------|----------|--------|---------|
-|`email`| str | yes | yes |---------|
-|`password`| str | yes |--------|
+|`email`| str | yes | yes ||
+|`password`| str | yes ||
 
 ```json
 {
