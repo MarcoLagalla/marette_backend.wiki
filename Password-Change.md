@@ -1,11 +1,11 @@
 | Name            | Password Change                              |
 |-----------------|----------------------------------------------|
 | Description     |  Change user's password and renew auth token |
-| URL             |  _api/v1/account/password/<int:id>_          |
-| Allowed methods |  POST                                        |
+| URL             |  _api/v1/account/password/`<int:id>`_          |
+| Allowed methods |  PUT                                         |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated |                             
 
-## POST
+## PUT
 ***
 Allows authenticated to user to change his own password.
 Destroys and renew the stored authentication token, this action has to be performed also by the client, updating the _auth_token_ cookie.
