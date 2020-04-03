@@ -1,8 +1,8 @@
 We have three endpoints:
-* List all user
-* List customers
-* List businesses
 
+* [List all user](#List-all-user)
+* [List customers](#List-customers)
+* [List businesses](#List-businesses)
 
 # List all user
 
