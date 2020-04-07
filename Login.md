@@ -24,7 +24,8 @@ Creates and stores an authentication token that **has to be included** in every 
 And returns a token like this with status --> `HTTP_200_OK`
 ```json
 {
-    "token": "91aa36797b2bb417ea7efcc5fa254c76cfcdcebb"
+    "token": "91aa36797b2bb417ea7efcc5fa254c76cfcdcebb",
+    "id": 4
 }
 ```
 
