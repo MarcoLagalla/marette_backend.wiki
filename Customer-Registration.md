@@ -29,6 +29,7 @@ When a user is created, returns also an Auth Token:
     "response": "successfully registered a new customer user",
     "username": "pippo34",
     "email": "prova@last.it",
-    "token": "3fdf5d982f82549023bce35c751920bb6a36174e"
+    "token": "3fdf5d982f82549023bce35c751920bb6a36174e",
+    "id": 4
 }
 ```
