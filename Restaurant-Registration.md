@@ -11,7 +11,7 @@
 Allows registering a new business user.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
-|`activity_name`| string | yes | yes ||
+|`activity_name`| string | yes | no||
 |`activity_description`| string | yes | no||
 |`city`| string| yes | no ||
 |`address`| string | yes | no ||
