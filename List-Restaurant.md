@@ -11,20 +11,17 @@ Anyone can retrieve the details.
 
 ```json
 {
-    "user": 77,
-    "username": "user1",
-    "email": "marcolagalla@yahoo.it",
-    "first_name": "",
-    "last_name": "",
-    "birth_date": "",
-    "cellphone_number": "+393457623743",
-    "is_superuser": false
+    "url": "bella-napoli",
+    "activity_name": "bella napoli",
+    "activity_description": "La migliore pizzeria di Pavia",
+    "city": "Pavia",
+    "address": "P.zza della Vittoria 10",
+    "cap": "27100"
 }
 ```
 
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
-|`HTTP_200_OK`         | return user profile  |
+|`HTTP_200_OK`         | return restaurant list  |
 |`HTTP_404_NOT_FOUND`  | user not found       |
-|`HTTP_401_UNAUTHORIZED`| user not authorized |
