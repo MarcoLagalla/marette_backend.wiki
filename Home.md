@@ -13,6 +13,8 @@ Here the documentation for APIs, organized by Django Applications.
 * [Password Reset](https://github.com/MarcoLagalla/marette_backend/wiki/Password-Reset)
 * [Account Activation](https://github.com/MarcoLagalla/marette_backend/wiki/Account-Activation)
 * [User Profile](https://github.com/MarcoLagalla/marette_backend/wiki/User-Profile)
+* [Update Costumer Profile](https://github.com/MarcoLagalla/marette_backend/wiki/Update-Costumer-Profile)
+* [Update Business Profile](https://github.com/MarcoLagalla/marette_backend/wiki/Update-Business-Profile)
 
 # Restaurant
 ***
