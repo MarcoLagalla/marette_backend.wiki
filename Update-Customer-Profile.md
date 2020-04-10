@@ -5,10 +5,15 @@
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated |
 
+## Parameters
+
+|Parameter | Type    | Description                 |
+|----------|---------|---------------------------- |
+|`<int:id>`| integer | user's ID (not customer id) |
 
 ## POST
 ***
-Performs an update of the updatable fields for customer's profile.
+Performs an update of the updatable fields for the customer's profile.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
 |`phone`| numeric | yes| yes | valid phone number |
