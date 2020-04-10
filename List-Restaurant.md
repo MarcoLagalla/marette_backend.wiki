@@ -3,19 +3,11 @@
 | Description     |  List registered restaurant              |
 | URL             |  _api/v1/webapp/restaurant/list_         |
 | Allowed methods |  GET                          |
-| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (IsAdmin, IsOwner)|
+| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AlloyAny)|
 
 ## GET
-Needs HTTP GET Authorization Token Header, like:
-
-`Authorization: Token 44d18cb0c6568336ba2dab512f5abfed319a1ef1`
-
-|Parameter | Type | Description |
-|----------|------|-------------|
-|`id`| int | valid user id |
-
-Returns the complete details list for the user profile that matches this token.
-So only the owner of the profile, or an admin, can retrieve the details.
+Returns the complete details list for the restaurant.
+Anyone can retrieve the details.
 
 ```json
 {
