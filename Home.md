@@ -16,6 +16,9 @@ Here the documentation for APIs, organized by Django Applications.
 
 # Restaurant
 ***
+## V1 API
+* [List Restaurant](...)
+* [Restaurant Registration](...)
 
 # Administration panel
 ***
