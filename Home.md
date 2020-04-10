@@ -18,7 +18,7 @@ Here the documentation for APIs, organized by Django Applications.
 ***
 ## V1 API
 * [List Restaurant](...)
-* [Restaurant Registration](...)
+* [Restaurant Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Restaurant-Registration)
 
 # Administration panel
 ***
