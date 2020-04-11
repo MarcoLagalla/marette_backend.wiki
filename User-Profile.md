@@ -25,7 +25,7 @@ So only the owner of the profile, or an admin, can retrieve the details.
     "first_name": "",
     "last_name": "",
     "birth_date": "",
-    "cellphone_number": "+393457623743",
+    "phone": "+393457623743",
     "is_superuser": false
 }
 ```
