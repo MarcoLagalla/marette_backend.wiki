@@ -17,6 +17,7 @@ Destroys and renew the stored authentication token, this action has to be perfor
 |-------|------|----------|--------|----------|
 |`old_password`| string | yes | no | |
 |`new_password`| string | yes | no | |
+|`new_password2`| string | yes | no | |
 
 ## Return value
 
