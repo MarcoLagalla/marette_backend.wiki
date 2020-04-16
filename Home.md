@@ -25,13 +25,12 @@ Here the documentation for APIs, organized by Django Applications.
 
 # Product
 ***
+## V1 API
 * [List Products](https://github.com/MarcoLagalla/marette_backend/wiki/List-Products)
 * [Add Product](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Product)
 * [Restaurant Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Restaurant-Registration)
 
 
-
-## V1 API
 
 # Administration panel
 ***
