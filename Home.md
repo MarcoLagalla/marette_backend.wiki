@@ -4,7 +4,7 @@ Here the documentation for APIs, organized by Django Applications.
 
 # Users authentication
 ***
-## v1 API
+## v1
 * [Customer Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Customer-Registration)
 * [Business Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Business-Registration)
 * [Login](https://github.com/MarcoLagalla/marette_backend/wiki/Login)
@@ -18,14 +18,14 @@ Here the documentation for APIs, organized by Django Applications.
 
 # Restaurant
 ***
-## v1 API
+## v1
 * [List Restaurant](https://github.com/MarcoLagalla/marette_backend/wiki/List-Restaurant)
 * [Restaurant Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Restaurant-Registration)
 
 
 # Product
 ***
-## v1 API
+## v1
 * [List Products](https://github.com/MarcoLagalla/marette_backend/wiki/List-Products)
 * [Add Product](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Product)
 * [Product Details](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Details)
@@ -37,7 +37,7 @@ Here the documentation for APIs, organized by Django Applications.
 
 # Administration panel
 ***
-## v1 API
+## v1
 * [List Users](https://github.com/MarcoLagalla/marette_backend/wiki/List-Users)
 
 
