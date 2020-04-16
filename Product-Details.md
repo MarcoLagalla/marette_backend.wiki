@@ -3,7 +3,7 @@
 | Description     |  Display product information             |
 | URL             |  _api/v1/webapp/restaurant/<int:id>/products/<int:p_id>/details_|
 | Allowed methods |  GET                          |
-| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET AllowAny|
+| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)| AllowAny|
 
 ## GET
 
