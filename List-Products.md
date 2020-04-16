@@ -13,6 +13,7 @@ Anyone can retrieve the details.
 ```json
 [
  {
+        "id": "45",
         "name": "Marghe",
         "description": "Pizza classica",
         "category": "Pizza",
