@@ -41,4 +41,5 @@ Here the documentation for APIs, organized by Django Applications.
 
 # Constants and Enums
 ***
-*[FOOD_CATEGORY_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/FOOD_CATEGORY_CHOICES)
+* [FOOD_CATEGORY_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/FOOD_CATEGORY_CHOICES)
+* [DISCOUNT_TYPES_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/DISCOUNT_TYPES_CHOICES)
