@@ -16,21 +16,38 @@ Returns the complete details list for the given product of the specified restaur
 
 ```json
 {
-    "user": 77,
-    "username": "user1",
-    "email": "marcolagalla@yahoo.it",
-    "first_name": "",
-    "last_name": "",
-    "birth_date": "",
-    "phone": "+393457623743",
-    "is_superuser": false,
-    "email_activated" : true
+    "id": 2,
+    "name": "Piadina cotta e zola",
+    "description": "la piada piu buona del mondo",
+    "category": "Panini e Piadine",
+    "price": "7.50",
+    "tags": [
+        {
+            "name": "Gluten Free",
+            "icon": null,
+            "description": "Senza glutine"
+        },
+        {
+            "name": "Piccante",
+            "icon": null,
+            "description": "piatto piccante"
+        }
+    ],
+    "discounts": [
+        {
+            "id": 2,
+            "title": "-1€",
+            "type": "Fisso",
+            "value": "1.00"
+        }
+    ],
+    "final_price": 6.5,
+    "image": "/media/C%3A/Users/Marco/PycharmProjects/marette_backend/media/piadina.jpg"
 }
 ```
 
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
-|`HTTP_200_OK`         | return user profile  |
-|`HTTP_404_NOT_FOUND`  | user not found       |
-|`HTTP_401_UNAUTHORIZED`| user not authorized |
+|`HTTP_200_OK`         | return product details  |
+|`HTTP_404_NOT_FOUND`  | product or restaurant not found     |
