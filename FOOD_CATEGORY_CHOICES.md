@@ -1,4 +1,4 @@
-```json
+```python
 FOOD_CATEGORY_CHOICES = [
     ('Altro', 'Altro'),
     ('Antipasto', 'Antipasto'),
