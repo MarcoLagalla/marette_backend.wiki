@@ -19,18 +19,21 @@ The users that make the request must have the authorization token associated wit
 |`tags`| list | no | no | List of `ProductTag` id|
 |`discounts`| list| no | no | List of `ProductDiscount` id|
 
+
+The backend look for `MultiPartParser`, `FormParser`, `FileUploadParser` because of the different type of input data, so it must be setted an Header:
+`"Content-Type": "multipart/form-data;"`
+
 **N.B.** The request has to be stacked in two-level, to handle the presence of the image file.
 ```json
 {
 "image": <FormData File>,
 "data": {
-	
 	"name": "Semplice col cotto",
 	"description": "Panino semplice ma buono",
 	"category": "Panini e Piadine",
 	"price": "5",
-	"tags": [1,2],
-	"discounts" : [3]
+	"tags": [1,2],  <-- These IDs must be retrieved with a Call To ProductTagsList
+	"discounts" : [3] <-- These IDs must be retrieved with a Call To ProductDiscountsList
       }
 }
 ```
@@ -38,4 +41,7 @@ The users that make the request must have the authorization token associated wit
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
-|`HTTP_200_OK`         | return restaurant list  |
+|`HTTP_201_CREATED`    | Product added        |
+|`HTTP_404_NOT_FOUND`  | Restaurant/Token not found   |
+|`HTTP_401_UNAUTHORIZED` | Wrong Token for this restaruant    |
+|`HTTP_400_BAD_REQUEST`    | Error in parameters |
