@@ -37,3 +37,8 @@ Here the documentation for APIs, organized by Django Applications.
 ***
 ## v1 API
 * [List Users](https://github.com/MarcoLagalla/marette_backend/wiki/List-Users)
+
+
+# Constants and Enums
+***
+*[FOOD_CATEGORY_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/FOOD_CATEGORY_CHOICES)
