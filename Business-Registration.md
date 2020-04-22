@@ -21,6 +21,7 @@ Allows registering a new business user.
 |`cf`| string | yes | yes |italian ssn|
 |`city`| string| yes | no ||
 |`address`| string| yes | no ||
+|`n_civ`| numeric | yes| yes |  |
 |`cap`| numeric | yes | no ||
 |`phone`| numeric | yes| yes | valid phone number |
 
