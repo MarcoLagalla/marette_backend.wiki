@@ -17,6 +17,7 @@ Needs HTTP GET Authorization Token Header, like:
 Returns the complete details list for the user profile that matches this token.
 So only the owner of the profile, or an admin, can retrieve the details.
 
+User Example
 ```json
 {
     "user": 77,
@@ -28,6 +29,23 @@ So only the owner of the profile, or an admin, can retrieve the details.
     "phone": "+393457623743",
     "is_superuser": false,
     "email_activated" : true
+}
+```
+
+Business User Example
+```json
+{
+    "user": 77,
+    "username": "user1",
+    "email": "marcolagalla@yahoo.it",
+    "first_name": "",
+    "last_name": "",
+    "birth_date": "",
+    "phone": "+393457623743",
+    "is_superuser": false,
+    "email_activated" : true,
+    ....
+    "n_civ":"10"
 }
 ```
 
