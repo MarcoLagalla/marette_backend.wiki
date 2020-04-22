@@ -15,6 +15,7 @@ Allows registering a new business user.
 |`activity_description`| string | yes | no||
 |`city`| string| yes | no ||
 |`address`| string | yes | no ||
+|`n_civ`| numeric | yes| yes |  |
 |`cap`| numeric | yes | no | valid cap number|
 |`restaurant_number`| numeric | yes | no| valid phone number|
 |`p_iva`| numeric | yes | yes| valid P_iva number|
