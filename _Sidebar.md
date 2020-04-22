@@ -5,4 +5,4 @@
 
 ***
 
-## [Constants](https://github.com/MarcoLagalla/marette_backend/wiki#constants-and-enums)
+## [Constants and Enums](https://github.com/MarcoLagalla/marette_backend/wiki#constants-and-enums)
