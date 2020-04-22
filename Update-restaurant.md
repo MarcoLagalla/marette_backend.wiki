@@ -1,7 +1,7 @@
 | Name            | Update Restaurant        |
 |-----------------|------------------------------------------|
 | Description     | allows updating restaurant information      |
-| URL             |  _restaurant/<int:id>/<slug:slug>/update-     |
+| URL             |  _restaurant/<int:id>/<slug:slug>/update_     |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated, IsBusiness |
 
