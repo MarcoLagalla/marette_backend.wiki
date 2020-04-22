@@ -43,7 +43,7 @@ Provided the right reset token, allows setting a new password.
 |-------|------|----------|--------|----------|
 |`token`| string | yes | yes | |
 |`password`| string | yes | yes | |
-
+|`password2`| string | yes | yes | must match `password`|
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
