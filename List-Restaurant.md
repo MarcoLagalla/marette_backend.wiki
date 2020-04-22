@@ -15,7 +15,8 @@ Anyone can retrieve the details.
     "activity_name": "bella napoli",
     "activity_description": "La migliore pizzeria di Pavia",
     "city": "Pavia",
-    "address": "P.zza della Vittoria 10",
+    "address": "P.zza della Vittoria",
+    "n_civ":"10",
     "cap": "27100"
 }
 ```
