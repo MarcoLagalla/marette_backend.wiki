@@ -18,7 +18,7 @@ Returns the complete details list for the user profile that matches this token.
 So only the owner of the profile, or an admin, can retrieve the details.
 
 User Example
-```json
+```python
 {
     "user": 77,
     "username": "user1",
@@ -33,7 +33,7 @@ User Example
 ```
 
 Business User Example
-```json
+```python
 {
     "user": 77,
     "username": "user1",
@@ -46,6 +46,7 @@ Business User Example
     "email_activated" : true,
     ....
     "n_civ":"10"
+    "restaurants" : [1,2,3] <-- restaurant's ids
 }
 ```
 
