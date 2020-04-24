@@ -1,7 +1,7 @@
 | Name            | Restaurant Show                          |
 |-----------------|------------------------------------------|
 | Description     |  Display Restaurant Information                   |
-| URL             |  _api/v1/restaurant/<int:id>/<slug:slug>_     |
+| URL             |  _api/v1/restaurant/<int:id>_     |
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
