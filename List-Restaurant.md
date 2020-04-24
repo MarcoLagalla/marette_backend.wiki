@@ -10,7 +10,8 @@ Returns the complete details list for the restaurant.
 Anyone can retrieve the details.
 
 ```json
- {
+[
+    {
         "id": 1,
         "slug": "bella-napoli",
         "url": "1/bella-napoli",
@@ -21,6 +22,7 @@ Anyone can retrieve the details.
         "n_civ": 20,
         "cap": 21000
     }
+]
 ```
 
 ## Return codes
