@@ -15,6 +15,7 @@
 Returns the complete details for the restaurant that matches this ID.
 Anyone can retrieve the details.
 
+```json
 {
     "id": 1,
     "slug": "bella-napoli",
@@ -26,7 +27,7 @@ Anyone can retrieve the details.
     "n_civ": 20,
     "cap": 21000
 }
-
+```
 
 ## Return codes
 | Status               | Description          |
