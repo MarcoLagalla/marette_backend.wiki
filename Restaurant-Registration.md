@@ -23,7 +23,7 @@ Allows registering a new business user.
 
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
-If not authorized, returns --> HTTP_403_FORBIDDEN
+If not authorized, returns --> `HTTP_403_FORBIDDEN`
 
  
 ```json
