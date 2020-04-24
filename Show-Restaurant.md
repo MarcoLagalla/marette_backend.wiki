@@ -10,7 +10,7 @@
 
 |Parameter | Type | Description |
 |----------|------|-------------|
-|`id`| int | valid restaurant id |
+|`<int:id>`| integer | valid restaurant's ID |
 
 Returns the complete details for the restaurant that matches this ID.
 Anyone can retrieve the details.
