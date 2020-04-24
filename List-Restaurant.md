@@ -10,15 +10,17 @@ Returns the complete details list for the restaurant.
 Anyone can retrieve the details.
 
 ```json
-{
-    "url": "bella-napoli",
-    "activity_name": "bella napoli",
-    "activity_description": "La migliore pizzeria di Pavia",
-    "city": "Pavia",
-    "address": "P.zza della Vittoria",
-    "n_civ":"10",
-    "cap": "27100"
-}
+ {
+        "id": 1,
+        "slug": "bella-napoli",
+        "url": "1/bella-napoli",
+        "activity_name": "bella napoli",
+        "activity_description": "pizzeria bella napoli",
+        "city": "pavia",
+        "address": "via scinni di ca sutta",
+        "n_civ": 20,
+        "cap": 21000
+    }
 ```
 
 ## Return codes
