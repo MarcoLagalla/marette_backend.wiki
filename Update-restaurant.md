@@ -33,4 +33,4 @@ Performs an update of the updatable fields for the restaurant.
 **Authorization token is needed**
 
 If all parameters are valid, returns --> `HTTP_200_OK` or otherwise --> `HTTP_400_BAD_REQUEST`
-If not authorized --> 'HTTP_401_UNAUTHORIZED'
+If not authorized --> `HTTP_401_UNAUTHORIZED`
