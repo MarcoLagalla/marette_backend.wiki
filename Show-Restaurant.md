@@ -6,12 +6,26 @@
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
 
+## GET
+
 |Parameter | Type | Description |
 |----------|------|-------------|
 |`id`| int | valid restaurant id |
 
 Returns the complete details for the restaurant that matches this ID.
 Anyone can retrieve the details.
+
+{
+    "id": 1,
+    "slug": "bella-napoli",
+    "url": "1/bella-napoli",
+    "activity_name": "bella napoli",
+    "activity_description": "pizzeria bella napoli",
+    "city": "pavia",
+    "address": "via scinni di ca sutta",
+    "n_civ": 20,
+    "cap": 21000
+}
 
 
 ## Return codes
