@@ -24,7 +24,7 @@ The backend look for `MultiPartParser`, `FormParser`, `FileUploadParser` because
 `"Content-Type": "multipart/form-data;"`
 
 **N.B.** The request has to be stacked in two-level, to handle the presence of the image file.
-```json
+```python
 {
 "image": <FormData File>,
 "data": {
