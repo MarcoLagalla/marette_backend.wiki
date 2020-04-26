@@ -25,12 +25,12 @@ Anyone can retrieve the details.
                 {
                     "name": "Vegetariano",
                     "icon": null,
-                    "description": "Un po meno schifo"
+                    "description": "cibo vegano"
                 }
             ],
             "discounts": [],
             "final_price": 10.0,
-            "image": "/media/C%3A/Users/Marco/PycharmProjects/marette_backend/media/dema.png"
+            "image": "media/dema.png"
         }
     ],
     "Contorno": [],
