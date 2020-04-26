@@ -1,7 +1,7 @@
 | Name            |  List Products                           |
 |-----------------|------------------------------------------|
 | Description     |  List all products for the restaurant    |
-| URL             |  _api/v1/webapp/restaurant/<int:id>/products_   |
+| URL             |  _api/v1/webapp/restaurant/`<int:id>`/products_   |
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AlloyAny)|
 
