@@ -2,8 +2,6 @@
 FOOD_CATEGORY_CHOICES = [
     ('Altro', 'Altro'),
     ('Antipasto', 'Antipasto'),
-    ('Primo', 'Primo'),
-    ('Secondo', 'Secondo'),
     ('Contorno', 'Contorno'),
     ('Dessert', 'Dessert'),
     ('Caffetteria', 'Caffetteria'),
