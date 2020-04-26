@@ -7,47 +7,59 @@
 
 ## GET
 Returns the complete details list for all of the products of the restaurant with id: `<int:id>`
+Products are returned by category as for [FOOD_CATEGORY_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/FOOD_CATEGORY_CHOICES)
 Anyone can retrieve the details.
 
 **N.B** here image URLs are filled with placeholders. In production will return the /media/ URL.
 ```json
-[
- {
-        "id": "45",
-        "name": "Marghe",
-        "description": "Pizza classica",
-        "category": "Pizza",
-        "price": "5.90",
-        "tags": [
-            {
-                "name": "Vegano",
-                "icon": "http://127.0.0.1:8000/media/C%3A/Users/Marco/PycharmProjects/marette_backend/media/glutenfree.png",
-                "description": "Cibo vegano"
-            },
-            {
-                "name": "Vegetariano",
-                "icon": null,
-                "description": "Descrizione cibo veg"
-            }
-        ],
-        "discounts": [
-            {
-                "id": 4,
-                "title": "-15€",
-                "type": "Fisso",
-                "value": "15.00"
-            }
-        ],
-        "final_price": 0,
-        "image": "http://127.0.0.1:8000/media/C%3A/Users/Marco/PycharmProjects/marette_backend/public/media/pizza_Z7JugDz.jpg"
-    },
-   { 
-  ...
-   }
-]
+{
+    "Altro": [],
+    "Antipasto": [
+        {
+            "id": 3,
+            "name": "Insalata di cavolo",
+            "description": "insalatina",
+            "category": "Antipasto",
+            "price": "10.00",
+            "tags": [
+                {
+                    "name": "Vegetariano",
+                    "icon": null,
+                    "description": "Un po meno schifo"
+                }
+            ],
+            "discounts": [],
+            "final_price": 10.0,
+            "image": "/media/C%3A/Users/Marco/PycharmProjects/marette_backend/media/dema.png"
+        }
+    ],
+    "Contorno": [],
+    "Dessert": [],
+    "Caffetteria": [],
+    "Panetteria": [],
+    "Panini e Piadine": [],
+    "Pizza": [],
+    "Primo": [],
+    "Secondo": [
+        {
+            "id": 20,
+            "name": "Vitello Tonnato",
+            "description": "vitello",
+            "category": "Secondo",
+            "price": "8.00",
+            "tags": [],
+            "discounts": [],
+            "final_price": 8.0,
+            "image": "placeholder/product/secondo.png"
+        }
+    ],
+    "Snack": []
+}
 ```
 
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
 |`HTTP_200_OK`         | return restaurant list  |
+|`HTTP_204_NO_CONTENT`         | the restaurant does not have products |
+|`HTTP_404_NOT_FOUND`         | no restaurant with the givend id |
