@@ -1,9 +1,9 @@
 | Name            | Product Detail                           |
 |-----------------|------------------------------------------|
 | Description     |  Display product information             |
-| URL             |  _api/v1/webapp/restaurant/<int:id>/products/<int:p_id>/delete|
+| URL             |  _api/v1/webapp/restaurant/<int:id>/products/<int:p_id>/details|
 | Allowed methods |  POST                          |
-| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)| IsAuthenticated, IsBusiness, IsOwner|
+| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)| AllowAny|
 
 ## POST
 
@@ -12,11 +12,42 @@
 |`id`| int | valid restaurant id |
 |`p_id`| int | valid product id |
 
-Remove the selected product from the database.
+Lists all details for the given product of the given restaurant:
+```python
+{
+    "id": 2,
+    "name": "Piadina cotta e zola",
+    "description": "la piada piu buona del mondo",
+    "category": "Panini e Piadine",
+    "price": "7.50",
+    "tags": [
+        {
+            "name": "Gluten Free",
+            "icon": null,
+            "description": "Senza glutine"
+        },
+        {
+            "name": "Piccante",
+            "icon": null,
+            "description": "Cibo piccante"
+        }
+    ],
+    "discounts": [
+        {
+            "id": 2,
+            "title": "-1€",
+            "type": "Fisso",
+            "value": "1.00"
+        }
+    ],
+    "final_price": 6.5,
+    "image": "media/piadina.jpg",
+    "show_image": true
+}
+```
 
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
 |`HTTP_200_OK`         | deleted  |
 |`HTTP_404_NOT_FOUND`  | product or restaurant not found     |
-|`HTTP_401_UNAUTHORIZED`  | action not authorized     |
