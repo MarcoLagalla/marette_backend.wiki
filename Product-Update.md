@@ -1,7 +1,7 @@
 | Name            | Update Product                           |
 |-----------------|------------------------------------------|
 | Description     | allows updating profile information      |
-| URL             |  _restaurant/<int:id>/products/<int:p_id>/update_      |
+| URL             |  _restaurant/`<int:id>`/products/`<int:p_id>`/update_      |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated, IsBusiness, IsOwner |
 
@@ -20,4 +20,10 @@ Accepts the same fields as for [Add Product](https://github.com/MarcoLagalla/mar
 
 **Authorization token is needed**
 
-If all parameters are valid, returns --> `HTTP_200_OK` or otherwise --> `HTTP_400_BAD_REQUEST`
+## Return codes
+| Status               | Description          |
+|----------------------|----------------------|
+|`HTTP_200_OK`         | deleted  |
+|`HTTP_400_BAD_REQUEST`  | wrong parameters    |
+|`HTTP_404_NOT_FOUND`  | product or restaurant not found     |
+|`HTTP_401_UNAUTHORIZED`  | action unauthorized     |
