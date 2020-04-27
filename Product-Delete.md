@@ -1,6 +1,6 @@
 | Name            | Product Detail                           |
 |-----------------|------------------------------------------|
-| Description     |  Display product information             |
+| Description     |  Delete this product from db             |
 | URL             |  _api/v1/webapp/restaurant/<int:id>/products/<int:p_id>/delete|
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)| IsAuthenticated, IsBusiness, IsOwner|
