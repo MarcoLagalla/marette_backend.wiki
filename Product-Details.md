@@ -2,10 +2,10 @@
 |-----------------|------------------------------------------|
 | Description     |  Display product information             |
 | URL             |  _api/v1/webapp/restaurant/<int:id>/products/<int:p_id>/details|
-| Allowed methods |  POST                          |
+| Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)| AllowAny|
 
-## POST
+## GET
 
 |Parameter | Type | Description |
 |----------|------|-------------|
