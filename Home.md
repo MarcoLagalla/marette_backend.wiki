@@ -45,11 +45,15 @@ Here the documentation for APIs, organized by Django Applications.
    * [ProductDiscount Edit](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-edit)
    * [ProductDiscount Delete](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-delete)
 
+   ### Menu
+   * [List Menus](https://github.com/MarcoLagalla/marette_backend/wiki/List-Menus)
+   * [Add Menu](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Menu)
+
+
 # Administration panel
 ***
 ## v1
 * [List Users](https://github.com/MarcoLagalla/marette_backend/wiki/List-Users)
-
 
 # Constants and Enums
 ***
