@@ -1,6 +1,6 @@
-| Name            |  List Products                           |
+| Name            |  List ProductTags                           |
 |-----------------|------------------------------------------|
-| Description     |  List all products for the restaurant    |
+| Description     |  List all product tags    |
 | URL             |  _api/v1/webapp/restaurant/product/tags_ |
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
