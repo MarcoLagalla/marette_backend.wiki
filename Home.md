@@ -28,22 +28,22 @@ Here the documentation for APIs, organized by Django Applications.
 # Product
 ***
 ## v1
-    ### Product
-    * [List Products](https://github.com/MarcoLagalla/marette_backend/wiki/List-Products)
-    * [Add Product](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Product)
-    * [Product Details](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Details)
-    * [Product Update](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Update)
-    * [Product Delete](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Delete)
+   ### Product
+   * [List Products](https://github.com/MarcoLagalla/marette_backend/wiki/List-Products)
+   * [Add Product](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Product)
+   * [Product Details](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Details)
+   * [Product Update](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Update)
+   * [Product Delete](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Delete)
 
-    ### ProductTags
-    * [List ProductTags](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
-
-    ### ProductDiscounts
-    * [List ProductDiscounts](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
-    * [Add ProductDiscount](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
-    * [ProductDiscount details](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
-    * [ProductDiscount edit](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
-    * [ProductDiscount delete](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
+   ### ProductTags
+   * [List ProductTags](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
+    
+   ### ProductDiscounts
+   * [List ProductDiscounts](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
+   * [Add ProductDiscount](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
+   * [ProductDiscount details](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
+   * [ProductDiscount edit](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
+   * [ProductDiscount delete](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
 
 # Administration panel
 ***
