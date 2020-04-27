@@ -1,37 +1,32 @@
-| Name            |  List ProductTags                           |
+| Name            |  List ProductDiscounts                   |
 |-----------------|------------------------------------------|
-| Description     |  List all product tags    |
-| URL             |  _api/v1/webapp/restaurant/product/tags_ |
+| Description     |  List all discounts registered for the given restaurant    |
+| URL             |  _restaurant/`<int:id>`/discounts_ |
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
 ## GET
-Retrieve the list of all available ProductTags
+Retrieve the list of all available ProductTags for the given restaurant:
+
 ```python
 [
     {
-        "id": 1,
-        "name": "Vegano",
-        "icon": "media/vegan.png",
-        "description": "dolor"
-    },
-    {
         "id": 2,
-        "name": "Vegetariano",
-        "icon": "media/vegetarian.png",
-        "description": "ipsum"
+        "title": "-1€",
+        "type": "Fisso",
+        "value": "1.00"
     },
     {
         "id": 3,
-        "name": "Gluten Free",
-        "icon": "media/glutenfree.png",
-        "description": "Senza glutine"
+        "title": "-2€",
+        "type": "Fisso",
+        "value": "2.00"
     },
     {
         "id": 4,
-        "name": "Piccante",
-        "icon": "media/spicy.png",
-        "description": "lorem"
+        "title": "-15",
+        "type": "Fisso",
+        "value": "15.00"
     }
 ]
 ```
@@ -39,4 +34,6 @@ Retrieve the list of all available ProductTags
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
-|`HTTP_200_OK`         | return product tags list  |
+|`HTTP_200_OK`         | return product discounts list  |
+|`HTTP_404_NOT_FOUND`  | restaurant with this ID not found  |
+|`HTTP_204_NO_CONTENT` | empty list  |
