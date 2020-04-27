@@ -11,9 +11,11 @@ Create a new ProductDiscount available into the restaurant matching the given ID
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
 |`title`| string | yes | no | name to display|
-|`type`| string | yes | no | `Fisso` or `Percentuale` |
+|`type`| [DISCOUNT_TYPES_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/DISCOUNT_TYPES_CHOICES)| yes | no | `Fisso` or `Percentuale` |
 |`value`| decimal| yes | no| if `type=Percentuale` must be in range [0-100] |
 
+A 'Fixed' discount express a 'value' that is a decimal (positive) number that has to be subtracted to the original price.
+A 'Percentage' discount express a 'value' in the range from 0% to 100% of the original price that has to be subtracted.
 
 ## Return codes
 | Status               | Description          |
