@@ -1,0 +1,24 @@
+| Name            |  List ProductDiscounts                   |
+|-----------------|------------------------------------------|
+| Description     |  List all discounts registered for the given restaurant    |
+| URL             |  _restaurant/`<int:id>`/discounts/add_ |
+| Allowed methods |  POST                          |
+| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (IsBusiness, IsOwner)|
+
+## POST
+Create a new ProductDiscount available into the restaurant matching the given ID.
+
+| Field | Type | Required | Unique | Comments |
+|-------|------|----------|--------|----------|
+|`title`| string | yes | no | name to display|
+|`type`| string | yes | no | `Fisso` or `Percentuale` |
+|`value`| decimal| yes | no| if `type=Percentuale` must be in range [0-100] |
+
+
+## Return codes
+| Status               | Description          |
+|----------------------|----------------------|
+|`HTTP_201_CREATED`         | ok  |
+|`HTTP_404_NOT_FOUND`  | restaurant with this ID not found  |
+|`HTTP_400_BAD_REQUEST` | wrong parameters |
+|`HTTP_401_UNAUTHORIZED` |action not authorized |
