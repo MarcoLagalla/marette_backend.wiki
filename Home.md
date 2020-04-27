@@ -34,6 +34,7 @@ Here the documentation for APIs, organized by Django Applications.
 * [Product Update](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Update)
 * [Product Delete](https://github.com/MarcoLagalla/marette_backend/wiki/Product-Delete)
 
+* [List ProductTags](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductTags)
 
 
 
