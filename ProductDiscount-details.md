@@ -6,4 +6,4 @@
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
 ## GET
-Simply returns the details only for the given discount. (Not really useful)
+Simply returns the details only for the given discount with ID `<int:d_id>` . (Not really useful)
