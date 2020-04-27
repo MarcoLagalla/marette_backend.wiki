@@ -41,9 +41,9 @@ Here the documentation for APIs, organized by Django Applications.
    ### ProductDiscounts
    * [List ProductDiscounts](https://github.com/MarcoLagalla/marette_backend/wiki/List-ProductDiscounts)
    * [Add ProductDiscount](https://github.com/MarcoLagalla/marette_backend/wiki/Add-ProductDiscount)
-   * [ProductDiscount details](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-details)
-   * [ProductDiscount edit](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-edit)
-   * [ProductDiscount delete](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-delete)
+   * [ProductDiscount Details](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-details)
+   * [ProductDiscount Edit](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-edit)
+   * [ProductDiscount Delete](https://github.com/MarcoLagalla/marette_backend/wiki/ProductDiscount-delete)
 
 # Administration panel
 ***
