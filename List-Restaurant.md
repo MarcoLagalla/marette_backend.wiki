@@ -3,7 +3,7 @@
 | Description     |  List registered restaurant              |
 | URL             |  _api/v1/webapp/restaurant/list_         |
 | Allowed methods |  GET                          |
-| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AlloyAny)|
+| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
 ## GET
 Returns the complete details list for the restaurant.
