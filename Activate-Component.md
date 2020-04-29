@@ -13,7 +13,7 @@ Only the logged owner can make this request.
 | Name | Type | Description |
 |----------|------------|----------------|
 |`<int:id>`| integer | Target restaurant ID |
-|`<str:type>` | `[RESTAURANT_COMPONENTS](https://github.com/MarcoLagalla/marette_backend/wiki/RESTAURANT_COMPONENTS)` | valid panel name |
+|`<str:type>` | [`RESTAURANT_COMPONENTS`](https://github.com/MarcoLagalla/marette_backend/wiki/RESTAURANT_COMPONENTS) | valid panel name |
 
 ## Return codes
 | Status               | Description          |
