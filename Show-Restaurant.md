@@ -25,7 +25,29 @@ Anyone can retrieve the details.
     "city": "pavia",
     "address": "via scinni di ca sutta",
     "n_civ": 20,
-    "cap": 21000
+    "cap": 21000,
+    "components": {
+        "home": {
+            "id": 3,
+            "show": false
+        },
+        "vetrina": {
+            "id": 2,
+            "show": false
+        },
+        "menu": {
+            "id": 1,
+            "show": false
+        },
+        "galleria": {
+            "id": 1,
+            "show": false
+        },
+        "eventi": {
+            "id": 1,
+            "show": false
+        }
+    }
 }
 ```
 
