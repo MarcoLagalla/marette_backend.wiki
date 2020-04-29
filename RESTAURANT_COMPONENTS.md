@@ -1,10 +1,10 @@
 ```python
 RESTAURANT_COMPONENTS = [
-    ('Home', 'Home'),
-    ('Vetrina', 'Vetrina'),
-    ('Menù', 'Menù'),
-    ('Galleria', 'Galleria'),
-    ('Contattaci', 'Contattaci'),
-    ('Eventi', 'Eventi'),
+    ('home', 'home'),
+    ('vetrina', 'vetrina'),
+    ('menu', 'menu'),
+    ('galleria', 'galleria'),
+    ('contattaci', 'contattaci'),
+    ('eventi', 'eventi'),
 ]
 ```
