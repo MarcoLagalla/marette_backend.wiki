@@ -49,6 +49,9 @@ Here the documentation for APIs, organized by Django Applications.
    * [List Menus](https://github.com/MarcoLagalla/marette_backend/wiki/List-Menus)
    * [Add Menu](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Menu)
 
+   ### Components
+   * [Activate Component](https://github.com/MarcoLagalla/marette_backend/wiki/Activate-Component)
+   * [Deactivate Component](https://github.com/MarcoLagalla/marette_backend/wiki/Deactivate-Component)
 
 # Administration panel
 ***
