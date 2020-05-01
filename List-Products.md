@@ -31,6 +31,7 @@ Anyone can retrieve the details.
             "discounts": [],
             "final_price": 10.0,
             "image": "media/dema.png",
+            "thumb_image": "media/thumbs/dema.png",
             "show_image": true
         }
     ],
@@ -52,6 +53,7 @@ Anyone can retrieve the details.
             "discounts": [],
             "final_price": 8.0,
             "image": "placeholder/product/secondo.png",
+            "thumb_image": "placeholder/product/thumbs/secondo.jpg",
             "show_image": true
         }
     ],
