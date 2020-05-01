@@ -29,6 +29,7 @@ If not authorized, returns --> `HTTP_403_FORBIDDEN`
 ```json
 {
     "response": "successfully registered a new restaurant",
-    "id_restaurant": 4
+    "id_restaurant": 2,
+    "slug": "bella-napoli"
 }
 ```
