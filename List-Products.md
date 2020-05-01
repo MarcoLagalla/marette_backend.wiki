@@ -63,5 +63,4 @@ Anyone can retrieve the details.
 | Status               | Description          |
 |----------------------|----------------------|
 |`HTTP_200_OK`         | return restaurant list  |
-|`HTTP_204_NO_CONTENT`         | the restaurant does not have products |
 |`HTTP_404_NOT_FOUND`         | no restaurant with the givend id |
