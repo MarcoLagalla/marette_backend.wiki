@@ -1,7 +1,7 @@
 | Name            | Add Product                              |
 |-----------------|------------------------------------------|
 | Description     |  List all products for the restaurant    |
-| URL             |  _api/v1/webapp/restaurant/<int:id>/products/add_   |
+| URL             |  _api/v1/webapp/restaurant/`<int:id>`/products/add_   |
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated, IsBusiness, IsOwner |
 
@@ -13,7 +13,7 @@ The users that make the request must have the authorization token associated wit
 |-------|------|----------|--------|----------|
 |`name`| string | yes | no ||
 |`description`| string | yes | no | |
-|`image`| File| yes | no| |
+|`image`| File| no | no| If null returns a placeholder based on Category|
 |`category`| string | yes | no| `FOOD_CATEGORY_CHOICES` |
 |`price`| decimal | yes | no ||
 |`tags`| list | no | no | List of `ProductTag` id|
