@@ -53,7 +53,6 @@ Here the documentation for APIs, organized by Django Applications.
    * [Delete Menu](https://github.com/MarcoLagalla/marette_backend/wiki/Delete-Menu)
 
    ### MenuEntry
-   * [List MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/List-MenuEntry)
    * [Add MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/Add-MenuEntry)
    * [Edit MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/Edit-MenuEntry)
    * [Details MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/Details-MenuEntry)
