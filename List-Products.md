@@ -32,7 +32,8 @@ Anyone can retrieve the details.
             "final_price": 10.0,
             "image": "media/dema.png",
             "thumb_image": "media/thumbs/dema.png",
-            "show_image": true
+            "show_image": true,
+            "available": true
         }
     ],
     "Contorno": [],
@@ -54,7 +55,8 @@ Anyone can retrieve the details.
             "final_price": 8.0,
             "image": "placeholder/product/secondo.png",
             "thumb_image": "placeholder/product/thumbs/secondo.jpg",
-            "show_image": true
+            "show_image": true,
+            "available": true
         }
     ],
     "Snack": []
