@@ -5,6 +5,12 @@
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated, IsBusiness, IsOwner |
 
+## Params 
+| Name | Type | Description |
+|--------|-----------|---------------|
+|`<int:id>`| int | Restaurant ID |
+|`<int:m_id>`| int | Menu ID |
+
 ## POST
 
 | Field | Type | Required | Unique | Comments |
