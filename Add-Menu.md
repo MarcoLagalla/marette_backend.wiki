@@ -21,3 +21,11 @@
  "entries": [2,56,34]  <-- IDS of existing MenuEntry for this restaurant
 }
 ```
+
+## Return codes
+| Status               | Description          |
+|----------------------|----------------------|
+|`HTTP_201_CREATED`    | Product added        |
+|`HTTP_404_NOT_FOUND`  | Restaurant/Token not found   |
+|`HTTP_401_UNAUTHORIZED` | Wrong Token for this restaruant    |
+|`HTTP_400_BAD_REQUEST`    | Error in parameters |
