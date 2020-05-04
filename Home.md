@@ -48,6 +48,16 @@ Here the documentation for APIs, organized by Django Applications.
    ### Menu
    * [List Menus](https://github.com/MarcoLagalla/marette_backend/wiki/List-Menus)
    * [Add Menu](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Menu)
+   * [Edit Menu](https://github.com/MarcoLagalla/marette_backend/wiki/Edit-Menu)
+   * [Details Menu](https://github.com/MarcoLagalla/marette_backend/wiki/Details-Menu)
+   * [Delete Menu](https://github.com/MarcoLagalla/marette_backend/wiki/Delete-Menu)
+
+   ### MenuEntry
+   * [List MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/List-MenuEntry)
+   * [Add MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/Add-MenuEntry)
+   * [Edit MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/Edit-MenuEntry)
+   * [Details MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/Details-MenuEntry)
+   * [Delete MenuEntry](https://github.com/MarcoLagalla/marette_backend/wiki/Delete-MenuEntry)
 
    ### Components
    * [Activate Component](https://github.com/MarcoLagalla/marette_backend/wiki/Activate-Component)
