@@ -26,6 +26,8 @@ Anyone can retrieve the details.
     "address": "via scinni di ca sutta",
     "n_civ": 20,
     "cap": 21000,
+    "restaurant_number": "+390131887693",
+    "p_iva": "11359591002",
     "components": {
         "home": {
             "id": 3,
