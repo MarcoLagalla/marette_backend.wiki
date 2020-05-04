@@ -1,7 +1,7 @@
 | Name            |  DetailsMenu                             |
 |-----------------|------------------------------------------|
 | Description     |  List all details for a menu              |
-| URL             |  _restaurant/`<int:id>`/discounts/`<int:m_id>`/details_         |
+| URL             |  _restaurant/`<int:id>`/menus/`<int:m_id>`/details_         |
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
