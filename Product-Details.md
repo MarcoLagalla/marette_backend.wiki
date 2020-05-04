@@ -42,7 +42,8 @@ Lists all details for the given product of the given restaurant:
     ],
     "final_price": 6.5,
     "image": "media/piadina.jpg",
-    "show_image": true
+    "show_image": true,
+    "available": true
 }
 ```
 
