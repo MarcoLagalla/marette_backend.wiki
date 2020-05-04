@@ -19,6 +19,7 @@ The users that make the request must have the authorization token associated wit
 |`tags`| list | no | no | List of `ProductTag` id|
 |`discounts`| list| no | no | List of `ProductDiscount` id|
 |`show_image`| bool| no | no | `default=True`|
+|`available`| bool | no | no | `default=True` |
 
 The backend look for `MultiPartParser`, `FormParser`, `FileUploadParser` because of the different type of input data, so it must be setted an Header:
 `"Content-Type": "multipart/form-data;"`
