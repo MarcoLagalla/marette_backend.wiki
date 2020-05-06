@@ -20,6 +20,7 @@ Lists all details for the given product of the given restaurant:
     "description": "la piada piu buona del mondo",
     "category": "Panini e Piadine",
     "price": "7.50",
+    "iva": 22,
     "tags": [
         {
             "name": "Gluten Free",
