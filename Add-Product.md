@@ -16,6 +16,7 @@ The users that make the request must have the authorization token associated wit
 |`image`| File| no | no| If null returns a placeholder based on Category|
 |`category`| string | yes | no| `FOOD_CATEGORY_CHOICES` |
 |`price`| decimal | yes | no ||
+|`iva`| integer | yes | no | Range [0-100]%, default=22%|
 |`tags`| list | no | no | List of `ProductTag` id|
 |`discounts`| list| no | no | List of `ProductDiscount` id|
 |`show_image`| bool| no | no | `default=True`|
@@ -33,6 +34,7 @@ The backend look for `MultiPartParser`, `FormParser`, `FileUploadParser` because
 	"description": "Panino semplice ma buono",
 	"category": "Panini e Piadine",
 	"price": "5",
+        "iva": 22,
 	"tags": [1,2],  <-- These IDs must be retrieved with a Call To ProductTagsList
 	"discounts" : [3] <-- These IDs must be retrieved with a Call To ProductDiscountsList
       }
