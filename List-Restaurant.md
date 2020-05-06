@@ -9,7 +9,7 @@
 Returns the complete details list for the restaurant.
 Anyone can retrieve the details.
 
-```json
+```python
 [
   {
         "id": 2,
@@ -39,7 +39,7 @@ Anyone can retrieve the details.
                 "value": "1.00"
             }
         ]
-    },
+    }
 ]
 ```
 
