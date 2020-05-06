@@ -21,6 +21,7 @@ Anyone can retrieve the details.
             "description": "insalatina",
             "category": "Antipasto",
             "price": "10.00",
+            "iva": "22",
             "tags": [
                 {
                     "name": "Vegetariano",
