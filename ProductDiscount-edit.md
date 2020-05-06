@@ -1,7 +1,7 @@
 | Name            |  Edit ProductDiscounts                   |
 |-----------------|------------------------------------------|
 | Description     |  Edit the given discount    |
-| URL             |  _restaurant/`<int:id>`/discounts/`<int:d_id>`/edit_ |
+| URL             |  _webapp/restaurant/`<int:id>`/products/discounts/`<int:d_id>`/edit_ |
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (IsBusiness, IsOwner)|
 
