@@ -24,6 +24,12 @@ Here the documentation for APIs, organized by Django Applications.
 * [Show Restaurant](https://github.com/MarcoLagalla/marette_backend/wiki/Show-Restaurant)
 * [Update Registration](https://github.com/MarcoLagalla/marette_backend/wiki/Update-Restaurant)
 
+### RestaurantDiscounts
+* [List RestaurantDiscounts](https://github.com/MarcoLagalla/marette_backend/wiki/List-RestaurantDiscounts)
+* [Add RestaurantDiscounts](https://github.com/MarcoLagalla/marette_backend/wiki/Add-RestaurantDiscounts)
+* [RestaurantDiscountsDetails](https://github.com/MarcoLagalla/marette_backend/wiki/RestaurantDiscounts-details)
+* [RestaurantDiscounts Edit](https://github.com/MarcoLagalla/marette_backend/wiki/RestaurantDiscounts-edit)
+* [RestaurantDiscounts Delete](https://github.com/MarcoLagalla/marette_backend/wiki/RestaurantDiscounts-delete)
 
 # Product
 ***
