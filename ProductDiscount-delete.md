@@ -1,7 +1,7 @@
 | Name            | ProductDiscount Delete                       |
 |-----------------|------------------------------------------|
 | Description     |  Display product information             |
-| URL             |  _webapp/restaurant/`<int:id>`/products/discounts/`<int:d_id>`/delete|
+| URL             |  _webapp/restaurant/`<int:id>`/products/discounts/`<int:d_id>`/delete_|
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)| IsAuthenticated, IsBusiness, IsOwner|
 
