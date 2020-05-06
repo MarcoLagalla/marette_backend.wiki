@@ -15,40 +15,53 @@
 Returns the complete details for the restaurant that matches this ID.
 Anyone can retrieve the details.
 
-```json
+```python
 {
-    "id": 1,
-    "slug": "bella-napoli",
-    "url": "1/bella-napoli",
-    "activity_name": "bella napoli",
-    "activity_description": "pizzeria bella napoli",
-    "city": "pavia",
-    "address": "via scinni di ca sutta",
-    "n_civ": 20,
-    "cap": 21000,
+    "id": 2,
+    "slug": "la-bouvette-dellingegnere",
+    "url": "2/la-bouvette-dellingegnere",
+    "activity_name": "La Bouvette Dell'Ingegnere",
+    "activity_description": "Descrizione",
+    "city": "Pavia",
+    "address": "Via Adolfo Ferrata 1",
+    "n_civ": 1,
+    "cap": 15058,
     "restaurant_number": "+390131887693",
     "p_iva": "11359591002",
+    "discounts": [
+        {
+            "id": 1,
+            "title": "Fuori tutto: 20% sui panini",
+            "category": "Panini e Piadine",
+            "type": "Percentuale",
+            "value": "20.00"
+        },
+        {
+            "id": 2,
+            "title": "-1€",
+            "category": "All",
+            "type": "Fisso",
+            "value": "1.00"
+        }
+    ],
     "components": {
         "home": {
-            "id": 3,
-            "show": false
+            "id": 1,
+            "show": true,
+            "name": "HOME",
+            "description": null,
+            "image": "/media/components/home/bouvette_KMaawa1.jpeg"
         },
         "vetrina": {
-            "id": 2,
+            "id": 1,
+            "name": "VETRINA",
+            "menu_giorno": null,
             "show": false
         },
-        "menu": {
-            "id": 1,
-            "show": false
-        },
-        "galleria": {
-            "id": 1,
-            "show": false
-        },
-        "eventi": {
-            "id": 1,
-            "show": false
-        }
+        "menu": null,
+        "galleria": null,
+        "eventi": null,
+        "contattaci": null
     }
 }
 ```
