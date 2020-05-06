@@ -18,6 +18,7 @@
 |`name`| string | yes | no ||
 |`description`| string| no | no||
 |`price`| decimal | yes | no | default=0 |
+|`iva`| integer | yes | no | Range [0-100]%, default=22%|
 |`entries`| list | no | no | List of `MenuEntry` id|
 
 ## Return codes
