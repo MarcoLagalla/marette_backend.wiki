@@ -1,7 +1,7 @@
 | Name            |  List ProductDiscounts                   |
 |-----------------|------------------------------------------|
 | Description     |  List all discounts registered for the given restaurant    |
-| URL             |  _restaurant/`<int:id>`/products/discounts_ |
+| URL             |  _webapp/restaurant/`<int:id>`/products/discounts_ |
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
