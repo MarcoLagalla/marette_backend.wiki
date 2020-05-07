@@ -18,6 +18,7 @@ Anyone can retrieve the details.
         "activity_name": "La Bouvette Dell'Ingegnere",
         "activity_description": "Descrizione",
         "city": "Pavia",
+        "image": "media/restaurant/place.png",
         "address": "Via Adolfo Ferrata 1",
         "n_civ": 1,
         "cap": 15058,
