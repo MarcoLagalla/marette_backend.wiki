@@ -11,6 +11,7 @@
 Allows registering a new business user.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
+|`image`| File| no | no| If null returns a placeholder|
 |`activity_name`| string | yes | no||
 |`activity_description`| string | yes | no||
 |`city`| string| yes | no ||
@@ -20,16 +21,32 @@ Allows registering a new business user.
 |`restaurant_number`| numeric | yes | no| valid phone number|
 |`p_iva`| numeric | yes | yes| valid P_iva number|
 
-
+```python
+{
+"image": <FormData File>,
+"data": {
+	"activity_name": "Pizza Mania",
+	"activity_description": "Pizzeria da asporto storica",
+	"city": "Panini e Piadine",
+	"address": "5",
+        "n_civ": 22,
+	"cap": 15057,
+	"restaurant_number" : 0131868685,
+        "p_iva": 0398493808 <-- must be valid (this is not)
+      }
+}
+```
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
 If not authorized, returns --> `HTTP_403_FORBIDDEN`
 
  
-```json
+```python
 {
     "response": "successfully registered a new restaurant",
     "id_restaurant": 2,
-    "slug": "bella-napoli"
+    "slug": "bella-napoli",
+    "url": "8/bella-napoli",
+    "image": "media/restaurant/place.png"
 }
 ```
