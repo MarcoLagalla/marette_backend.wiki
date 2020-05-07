@@ -21,7 +21,7 @@ Allows registering a new business user.
 |`restaurant_number`| numeric | yes | no| valid phone number|
 |`p_iva`| numeric | yes | yes| valid P_iva number|
 
-```python
+```json
 {
 "image": <FormData File>,
 "data": {
@@ -41,7 +41,7 @@ If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HT
 If not authorized, returns --> `HTTP_403_FORBIDDEN`
 
  
-```python
+```json
 {
     "response": "successfully registered a new restaurant",
     "id_restaurant": 2,
