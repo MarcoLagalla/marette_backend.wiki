@@ -20,6 +20,7 @@ Performs an update of the updatable fields for the restaurant.
 
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
+|`image`| File| no | no| If null returns a placeholder|
 |`activity_name`| string | yes | no||
 |`activity_description`| string | yes | no||
 |`city`| string | yes| yes |  |
