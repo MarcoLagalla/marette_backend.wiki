@@ -13,14 +13,12 @@
 |`description`| string| no | no||
 |`price`| decimal | yes | no | default=0 |
 |`iva`| integer | yes | no | Range [0-100]%, default=22%|
-|`entries`| list | no | no | List of `MenuEntry` id|
 
 ```python
 {
  "name": "Menu del giorno",
  "price" : 12,
- "iva": 22,
- "entries": [2,56,34]  <-- IDS of existing MenuEntry for this restaurant
+ "iva": 22
 }
 ```
 
