@@ -10,7 +10,7 @@
 Allows registering a new user.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
-|`avatar`| image | no | no | |
+|`avatar`| image | no | no | can be omitted |
 |`username`| string | yes | yes ||
 |`email`| string | yes | yes | used for login|
 |`password`| string | yes | yes | equals to `password2`|
