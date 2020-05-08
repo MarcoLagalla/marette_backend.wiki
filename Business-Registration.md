@@ -11,6 +11,7 @@
 Allows registering a new business user.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
+|`avatar`| image | no | no | can be omitted |
 |`username`| string | yes | yes ||
 |`email`| string | yes | yes | used for login|
 |`password`| string | yes | yes | equals to `password2`|
@@ -25,6 +26,26 @@ Allows registering a new business user.
 |`cap`| numeric | yes | no ||
 |`phone`| numeric | yes| yes | valid phone number |
 
+```json
+{
+    "avatar": <ImageFile>,
+    "data": {
+	"username": "Gestore",
+	"email": "gestore@bubit.it",
+	"password": "1234",
+        "password2": "1234",
+        "phone": "3456765345",
+        "first_name": "Mastro",
+        "last_name": "Lindo",
+        "birth_date": "1995-04-20",
+        "cf": "MSTLND94D20F205M",
+        "city": "Torino",
+        "address": "Via san GIovanni Bosco",
+        "n_civ": 9,
+        "cap": 16879
+    }
+}
+```
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
 
