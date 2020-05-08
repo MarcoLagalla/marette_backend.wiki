@@ -1,7 +1,7 @@
 | Name            | Edit MenuEntry                                 |
 |-----------------|------------------------------------------|
 | Description     |  Edit an existing  MenuEntry                          |
-| URL             |  _api/v1/webapp/restaurant/`<int:id>`/menus/entry/`<int:me_id>`/edit_   |
+| URL             |  _api/v1/webapp/restaurant/`<int:id>`/menus/`<int:m_id>`/entry/`<int:me_id>`/edit_   |
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated, IsBusiness, IsOwner |
 
@@ -9,6 +9,7 @@
 | Name | Type | Description |
 |--------|-----------|---------------|
 |`<int:id>`| int | Restaurant ID |
+|`<int:m_id>`| int | Menu ID |
 |`<int:me_id>`| int | MenuEntry ID |
 
 ## POST
