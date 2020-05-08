@@ -10,6 +10,7 @@
 Allows registering a new user.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
+|`avatar`| image | no | no | |
 |`username`| string | yes | yes ||
 |`email`| string | yes | yes | used for login|
 |`password`| string | yes | yes | equals to `password2`|
@@ -19,6 +20,18 @@ Allows registering a new user.
 |`birth_date`| string_date | no | no ||
 |`phone`| numeric | yes | yes | valid phone number|
 
+```json
+{
+    "avatar": <ImageFile>,
+    "data": {
+        "username": "Lucci",
+	"email": "mail@email.it",
+	"password": "1234",
+        "password2": "1234",
+        "phone": "3456765789"
+    }
+}
+```
 
 If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
 
