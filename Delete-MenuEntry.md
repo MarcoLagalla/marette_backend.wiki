@@ -1,7 +1,7 @@
 | Name            | MenuEntry Delete                       |
 |-----------------|------------------------------------------|
 | Description     |  Display MenuEntry information             |
-| URL             |  _restaurant/`<int:id>`/menus/entry/`<int:me_id>`/delete|
+| URL             |  _restaurant/`<int:id>`/menus/`<int:m_id>`/entry/`<int:me_id>`/delete|
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)| IsAuthenticated, IsBusiness, IsOwner|
 
@@ -9,8 +9,9 @@
 
 |Parameter | Type | Description |
 |----------|------|-------------|
-|`id`| int | valid restaurant id |
-|`me_id`| int | valid MenuEntry id |
+|`<int:id>`| int | valid restaurant id |
+|`<int:m_id>`| int | valid Menu ID |
+|`<int:me_id>`| int | valid MenuEntry id |
 
 Remove the selected MenuEntry from the database.
 (Checks if the user that make the request is the owner and is authorized)
