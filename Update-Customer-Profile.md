@@ -1,7 +1,7 @@
 | Name            | Update Customer Profile                  |
 |-----------------|------------------------------------------|
 | Description     | allows updating profile information      |
-| URL             |  _profile/<int:id>/customer/update_      |
+| URL             |  _profile/`<int:id>`/customer/update_      |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated |
 
