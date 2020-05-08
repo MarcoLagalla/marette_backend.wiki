@@ -16,6 +16,7 @@
 Performs an update of the updatable fields for the customer's profile.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
+|`avatar`| image | no | no | |
 |`phone`| numeric | yes| yes | valid phone number |
 
 **Authorization token is needed**
