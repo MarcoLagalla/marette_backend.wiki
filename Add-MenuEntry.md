@@ -1,7 +1,7 @@
 | Name            | Add MenuEntry                                 |
 |-----------------|------------------------------------------|
 | Description     |  Add a new MenuEntry                          |
-| URL             |  _api/v1/webapp/restaurant/`<int:id>`/menus/entry/add_   |
+| URL             |  _api/v1/webapp/restaurant/`<int:id>`/menus/`<int:m_id>`/entry/add_   |
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated, IsBusiness, IsOwner |
 
@@ -9,7 +9,7 @@
 | Name | Type | Description |
 |--------|-----------|---------------|
 |`<int:id>`| int | Restaurant ID |
-
+|`<int:m_id>`| int | Menu ID |
 ## POST
 
 | Field | Type | Required | Unique | Comments |
