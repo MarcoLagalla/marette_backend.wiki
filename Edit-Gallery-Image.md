@@ -13,7 +13,7 @@ Only the logged owner can make this request.
 | Name | Type | Description |
 |----------|------------|----------------|
 |`<int:id>`| integer | Target restaurant ID |
-
+|`<int:i_id>`| integer | Image ID |
 
 ### Fields
 | Name | Type | Required | Unique | Description |
