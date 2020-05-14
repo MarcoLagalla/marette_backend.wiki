@@ -1,7 +1,7 @@
 | Name            |  Activate Component                   |
 |-----------------|------------------------------------------|
 | Description     |  Activate the panel component for the restaurant    |
-| URL             |  _restaurant/`<int:id>`/components/`<str:type>`/activate'_ |
+| URL             |  _restaurant/`<int:id>`/components/`<str:type>`/activate_ |
 | Allowed methods |  POST                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (IsBusiness, IsOwner)|
 
