@@ -66,10 +66,8 @@ Here the documentation for APIs, organized by Django Applications.
    ### Components
    * [Activate Component](https://github.com/MarcoLagalla/marette_backend/wiki/Activate-Component)
    * [Deactivate Component](https://github.com/MarcoLagalla/marette_backend/wiki/Deactivate-Component)
-
    * [Edit Home Component](https://github.com/MarcoLagalla/marette_backend/wiki/Edit-Home-Component)
    * [Edit Vetrina Component](https://github.com/MarcoLagalla/marette_backend/wiki/Edit-Vetrina-Component)
-
    * [Add Gallery Image](https://github.com/MarcoLagalla/marette_backend/wiki/Add-Gallery-Image)
    * [Edit Gallery Image](https://github.com/MarcoLagalla/marette_backend/wiki/Edit-Gallery-Image)
    * [Delete Gallery Image](https://github.com/MarcoLagalla/marette_backend/wiki/Delete-Gallery-Image)
