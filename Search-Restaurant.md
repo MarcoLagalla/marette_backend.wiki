@@ -22,7 +22,7 @@ EXAMPLE
 ```python
 { 
 	"query": "pizz",
-	"city": "pavia"
+	"city": "milano"
 }
 
 ```
