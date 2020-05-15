@@ -7,13 +7,14 @@
 
 ## GET
 ***
-Performs a search on the restaurant could be done in several ways:
-- specify the city that the restaurant should match
-- specify a query its name or description match the query specified, or both city and query are specified to match .
+Performing a search on the restaurant could be done in several ways:
+- specify the city that the restaurant should match,
+- specify a query that partially or fully match restaurant name or description,
+- specify both city and query that the restaurant should match.
 
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
-|`query`| File| no | no| |
+|`query`| string| no | no| |
 |`city`| string | no| no |  |
 
 
