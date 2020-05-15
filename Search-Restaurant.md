@@ -20,7 +20,7 @@ Performing a search on the restaurant could be done in three ways:
 
 
 
-EXAMPLE
+Example of get request
 ```python
 { 
 	"query": "pizz",
