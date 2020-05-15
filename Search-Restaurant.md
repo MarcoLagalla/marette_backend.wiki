@@ -18,6 +18,18 @@ Performs a search for the restaurant that match the city specified or its name o
 Returns the complete list for the restaurant that match query specified.
 Anyone can retrieve the details.
 
+EXAMPLE
+get request 
+```python
+{ 
+	"query": "pizz",
+	"city": "pavia"
+
+}
+
+```
+may get as result something like
+
 ```python
 {
     "first": null,
