@@ -7,7 +7,9 @@
 
 ## GET
 ***
-Performs a search for the restaurant that match the city specified or its name or description match the query specified.
+Performs a search on the restaurant could be done in several ways:
+- specify the city that the restaurant should match
+- specify a query its name or description match the query specified, or both city and query are specified to match .
 
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
@@ -59,3 +61,4 @@ may get as result something like
 |----------------------|----------------------|
 |`HTTP_200_OK`         | return restaurant list  |
 |`HTTP_404_NOT_FOUND`  | restaurant not found       |
+|`HTTP_400_BAD_REQUEST` |if no query or city are specified as filter|
