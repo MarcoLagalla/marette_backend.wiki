@@ -7,7 +7,7 @@
 
 ## GET
 ***
-Performing a search on the restaurant could be done in several ways:
+Performing a search on the restaurant could be done in three ways:
 - specify the city that the restaurant should match,
 - specify a query that partially or fully match restaurant name or description,
 - specify both city and query that the restaurant should match.
@@ -18,8 +18,7 @@ Performing a search on the restaurant could be done in several ways:
 |`city`| string | no| no |  |
 
 
-Returns the complete list for the restaurant that match query specified.
-Anyone can retrieve the details.
+
 
 EXAMPLE
 ```python
@@ -29,7 +28,8 @@ EXAMPLE
 }
 
 ```
-may get as result something like
+Returns a sub list of the restaurant that match query specified, other restaurant can be retrieved following the URL provided by paginator.
+Anyone can retrieve the details.
 
 ```python
 {
