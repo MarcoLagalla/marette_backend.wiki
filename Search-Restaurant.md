@@ -19,12 +19,10 @@ Returns the complete list for the restaurant that match query specified.
 Anyone can retrieve the details.
 
 EXAMPLE
-get request 
 ```python
 { 
 	"query": "pizz",
 	"city": "pavia"
-
 }
 
 ```
