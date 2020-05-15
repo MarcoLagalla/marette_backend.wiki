@@ -6,6 +6,15 @@
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
 ## GET
+***
+Performs a search for the restaurant that match the city specified or its name or description match the query specified.
+
+| Field | Type | Required | Unique | Comments |
+|-------|------|----------|--------|----------|
+|`query`| File| no | no| |
+|`city`| string | no| no |  |
+
+
 Returns the complete list for the restaurant that match query specified.
 Anyone can retrieve the details.
 
