@@ -22,7 +22,7 @@ Allows registering a new business user.
 |`cf`| string | yes | yes |italian ssn|
 |`city`| string| yes | no ||
 |`address`| string| yes | no ||
-|`n_civ`| numeric | yes| yes |  |
+|`n_civ`| string | yes| yes |  |
 |`cap`| numeric | yes | no ||
 |`phone`| numeric | yes| yes | valid phone number |
 
@@ -41,7 +41,7 @@ Allows registering a new business user.
         "cf": "MSTLND94D20F205M",
         "city": "Torino",
         "address": "Via san GIovanni Bosco",
-        "n_civ": 9,
+        "n_civ": "9",
         "cap": 16879
     }
 }
