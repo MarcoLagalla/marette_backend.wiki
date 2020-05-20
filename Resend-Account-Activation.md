@@ -6,8 +6,7 @@
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsAuthenticated |                             
 
 ## Params:
-* `<int:id>` is the user's id as returned by [UserProfile]
-(https://github.com/MarcoLagalla/marette_backend/wiki/UserProfile)
+* `<int:id>` is the user's id as returned by [UserProfile](https://github.com/MarcoLagalla/marette_backend/wiki/UserProfile)
 
 
 ## POST
