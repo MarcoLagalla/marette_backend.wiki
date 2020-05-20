@@ -20,7 +20,7 @@ Performs an update of the updatable fields for the business's profile.
 |`avatar`| image | no | no | |
 |`city`| string | yes| yes |  |
 |`address`| string | yes| yes |  |
-|`n_civ`| numeric | yes| yes |  |
+|`n_civ`| string | yes| yes |  |
 |`cap`| string | yes| yes | valid cap (5 digits) |
 |`phone`| numeric | yes| yes | valid phone number |
 
