@@ -16,7 +16,7 @@ Allows registering a new business user.
 |`activity_description`| string | yes | no||
 |`city`| string| yes | no ||
 |`address`| string | yes | no ||
-|`n_civ`| numeric | yes| yes |  |
+|`n_civ`| string | yes| yes |  |
 |`cap`| numeric | yes | no | valid cap number|
 |`restaurant_number`| numeric | yes | no| valid phone number|
 |`p_iva`| numeric | yes | yes| valid P_iva number|
@@ -29,7 +29,7 @@ Allows registering a new business user.
 	"activity_description": "Pizzeria da asporto storica",
 	"city": "Panini e Piadine",
 	"address": "5",
-        "n_civ": 22,
+        "n_civ": "22/B",
 	"cap": 15057,
 	"restaurant_number" : 0131868685,
         "p_iva": 0398493808 <-- must be valid (this is not)
