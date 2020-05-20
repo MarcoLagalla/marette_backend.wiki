@@ -25,7 +25,7 @@ Performs an update of the updatable fields for the restaurant.
 |`activity_description`| string | yes | no||
 |`city`| string | yes| yes |  |
 |`address`| string | yes| yes |  |
-|`n_civ`| numeric | yes| yes |  |
+|`n_civ`| string | yes| yes |  |
 |`cap`| string | yes| yes | valid cap (5 digits) |
 |`restaurant_number`| numeric | yes | no| valid phone number|
 |`p_iva`| numeric | yes | yes| valid P_iva number|
