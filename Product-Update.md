@@ -9,7 +9,7 @@
 
 |Parameter | Type    | Description                 |
 |----------|---------|---------------------------- |
-|`<int:id>`| integer | user's ID (not business id) |
+|`<int:id>`| integer | Restaurant ID |
 |`<int:p_id>`| integer |product ID|
 
 ## POST
