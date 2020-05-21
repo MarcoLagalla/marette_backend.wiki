@@ -1,0 +1,61 @@
+| Name            |  Search Restaurant                         |
+|-----------------|------------------------------------------|
+| Description     |  Search registered restaurant by category             |
+| URL             |  _api/v1/webapp/restaurant/category         |
+| Allowed methods |  GET                          |
+| [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
+
+## GET
+***
+Performing a search on the restaurant that are present on a specific category.
+
+| Field | Type | Required | Unique | Comments |
+|-------|------|----------|--------|----------|
+|`restaurant_category`| string| yes | no| |
+
+
+
+
+Example of get request
+```python
+{ 
+	"restaurant_category": "Pizzeria"
+}
+
+```
+Returns a sub list of the restaurant that match the specified category, other restaurant can be retrieved following the URL provided by paginator.
+Anyone can retrieve the details.
+
+```python
+{
+    "first": null,
+    "previous": null,
+    "next": null,
+    "last": null,
+    "results": [
+        {
+            "id": 4,
+            "slug": "la-pizza-da-giove",
+            "url": "4/la-pizza-da-giove",
+            "activity_name": "la pizza da giove",
+            "activity_description": "mamma che buona questa pizza",
+            "image": "/media/placeholder/restaurant/placeholder.png",
+            "city": "milano",
+            "address": "via della roccia",
+            "n_civ": 78,
+            "cap": 27100,
+            "restaurant_number": "+393110276102",
+            "restaurant_category": "Pizzeria",
+            "p_iva": "00859590531",
+            "discounts": []
+        }
+    ]
+}
+```
+
+## Return codes
+| Status               | Description          |
+|----------------------|----------------------|
+|`HTTP_200_OK`         | return restaurant list  |
+|`HTTP_404_NOT_FOUND`  | restaurant not found       |
+|`HTTP_400_BAD_REQUEST` |if no category are specified as filter|
