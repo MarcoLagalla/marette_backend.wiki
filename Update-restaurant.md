@@ -29,7 +29,7 @@ Performs an update of the updatable fields for the restaurant.
 |`cap`| string | yes| yes | valid cap (5 digits) |
 |`restaurant_number`| numeric | yes | no| valid phone number|
 |`p_iva`| numeric | yes | yes| valid P_iva number|
-
+| `restaurant_category`| string | yes| no|restaurant category|
 
 **Authorization token is needed**
 
