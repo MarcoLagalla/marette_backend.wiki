@@ -20,7 +20,7 @@ Allows registering a new business user.
 |`cap`| numeric | yes | no | valid cap number|
 |`restaurant_number`| numeric | yes | no| valid phone number|
 |`p_iva`| numeric | yes | yes| valid P_iva number|
-
+| `restaurant_category`| string | yes| no|restaurant category|
 ```json
 {
 "image": <FormData File>,
@@ -32,7 +32,9 @@ Allows registering a new business user.
         "n_civ": "22/B",
 	"cap": 15057,
 	"restaurant_number" : 0131868685,
+        "restaurant_category": "Pizzeria",
         "p_iva": 0398493808 <-- must be valid (this is not)
+
       }
 }
 ```
