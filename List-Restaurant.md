@@ -11,7 +11,7 @@ Returns a sub list of the restaurant, other restaurant can be retrieved followin
 Anyone can retrieve the details.
 
 ```python
-[
+
   {
     "first": null,
     "previous": null,
@@ -37,7 +37,7 @@ Anyone can retrieve the details.
         },
      ]
   }
-]
+
 ```
 
 ## Return codes
