@@ -6,43 +6,36 @@
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
 ## GET
-Returns the complete details list for the restaurant.
+Returns a sub list of the restaurant, other restaurant can be retrieved following the URL provided by paginator.
 Anyone can retrieve the details.
 
 ```python
 [
   {
-        "id": 2,
-        "slug": "la-bouvette-dellingegnere",
-        "url": "2/la-bouvette-dellingegnere",
-        "activity_name": "La Bouvette Dell'Ingegnere",
-        "activity_description": "Descrizione",
-        "city": "Pavia",
-        "image": "media/restaurant/place.png",
-        "address": "Via Adolfo Ferrata 1",
-        "n_civ": 1,
-        "cap": 15058,
-        "restaurant_number": "+390131887693",
-        "p_iva": "11359591002",
-        "restaurant_category": "Pizzeria",
-        "restaurant_rank": 5,
-        "discounts": [
-            {
-                "id": 1,
-                "title": "Fuori tutto: 20% sui panini",
-                "category": "Panini e Piadine",
-                "type": "Percentuale",
-                "value": "20.00"
-            },
-            {
-                "id": 2,
-                "title": "-1€",
-                "category": "All",
-                "type": "Fisso",
-                "value": "1.00"
-            }
-        ]
-    }
+    "first": null,
+    "previous": null,
+    "next": null,
+    "last": null,
+    "results": [
+        {
+            "id": 1,
+            "slug": "bella-napoli",
+            "url": "1/bella-napoli",
+            "activity_name": "bella napoli",
+            "activity_description": "gsvrfrgdrtfb",
+            "image": "/media/placeholder/restaurant/placeholder.png",
+            "city": "pavia",
+            "address": "dante alighiweri",
+            "n_civ": "6757",
+            "cap": 21000,
+            "restaurant_number": "+393110276102",
+            "p_iva": "03419280960",
+            "discounts": [],
+            "restaurant_category": "Tavola calda",
+            "restaurant_rank": 4
+        },
+     ]
+  }
 ]
 ```
 
