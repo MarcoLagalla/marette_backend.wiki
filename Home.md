@@ -86,3 +86,4 @@ Here the documentation for APIs, organized by Django Applications.
 * [FOOD_CATEGORY_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/FOOD_CATEGORY_CHOICES)
 * [DISCOUNT_TYPES_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/DISCOUNT_TYPES_CHOICES)
 * [RESTAURANT_COMPONENTS](https://github.com/MarcoLagalla/marette_backend/wiki/RESTAURANT_COMPONENTS)
+* [RESTAURANT_CATEGORY](https://github.com/MarcoLagalla/marette_backend/wiki/RESTAURANT_CATEGORY)
