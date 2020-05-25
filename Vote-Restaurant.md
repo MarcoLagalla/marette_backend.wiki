@@ -19,8 +19,7 @@ Allows customer to vote only once each restaurant.
 }
 ```
 
-
-
+And in case of success, returns :
  
 ```json
 {
