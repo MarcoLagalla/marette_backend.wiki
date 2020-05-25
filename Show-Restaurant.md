@@ -28,6 +28,7 @@ Anyone can retrieve the details.
     "cap": 15058,
     "restaurant_number": "+390131887693",
     "p_iva": "11359591002",
+    "restaurant_rank": 5,
     "discounts": [
         {
             "id": 1,
