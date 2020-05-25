@@ -7,6 +7,7 @@
 
 ## GET
 Returns a sub list of the restaurant, other restaurant can be retrieved following the URL provided by paginator.
+
 Anyone can retrieve the details.
 
 ```python
