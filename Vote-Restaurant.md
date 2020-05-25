@@ -30,6 +30,10 @@ Allows customer to vote only once each restaurant.
 }
 ```
 
-If all parameters are valid, returns --> `HTTP_201_CREATED` or otherwise --> `HTTP_400_BAD_REQUEST`
-If not authorized, returns --> `HTTP_403_FORBIDDEN`
-If not valid restaurant id returns --> `HTTP_404_NOT_FOUND`
+## Return codes
+| Status               | Description          |
+|----------------------|----------------------|
+|`HTTP_201_CREATED`         | If the vote is valid  |
+|`HTTP_404_NOT_FOUND`  | restaurant or customer not found       |
+|`HTTP_403_FORBIDDEN`  | If not authorized |
+|`HTTP_400_BAD_REQUEST` |if vote is not valid|
