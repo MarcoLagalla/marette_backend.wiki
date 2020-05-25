@@ -11,7 +11,7 @@
 Allows customer to vote only once each restaurant.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
-|`vote`| numeric| yes | no| vote can be between 0 and 5|
+|`vote`| numeric| yes | no| vote can be between 0-5|
 
 ```json
 {
