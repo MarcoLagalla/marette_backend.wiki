@@ -1,4 +1,4 @@
-| Name            | Restaurant Registration                  |
+| Name            | Vote Restaurant                   |
 |-----------------|------------------------------------------|
 | Description     |  Allow customer to vote once a Restaurant      |
 | URL             |  _api/v1/webapp/restaurant/<int:id>/vote_          |
@@ -8,7 +8,7 @@
 
 ## POST
 ***
-Allows registering a new business user.
+Allows customer to vote only once each restaurant.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
 |`vote`| numeric| yes | no| vote can be between 0 and 5|
