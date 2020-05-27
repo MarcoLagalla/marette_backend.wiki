@@ -5,6 +5,10 @@
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsBusiness |
 
+## Params:
+| Name | type | Description |
+|-----------|-------|----------|
+|`<int:id>`| integer | Restaurant ID |
 
 ## POST
 ***
