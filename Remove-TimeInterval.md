@@ -1,7 +1,7 @@
 | Name            | Remove TimeInterval |
 |-----------------|------------------------------------------|
 | Description     |  Delete the timeinterval for the given restaurant      |
-| URL             |  _api/v1/webapp/restaurant/`<int:id>`/opening/day/`<int:d_id>`/interval/`<int:f_id>`/delete_          |
+| URL             |  _restaurant/`<int:id>`/opening/day/`<int:d_id>`/interval/`<int:f_id>`/delete_          |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsBusiness |
 
