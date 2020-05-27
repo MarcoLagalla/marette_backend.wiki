@@ -34,6 +34,15 @@ Here the documentation for APIs, organized by Django Applications.
 * [RestaurantDiscounts Edit](https://github.com/MarcoLagalla/marette_backend/wiki/RestaurantDiscounts-edit)
 * [RestaurantDiscounts Delete](https://github.com/MarcoLagalla/marette_backend/wiki/RestaurantDiscounts-delete)
 
+### Restaurant TimeTable
+* [Add TimeTable](https://github.com/MarcoLagalla/marette_backend/wiki/Add-TimeTable)
+* [Remove TimeTable](https://github.com/MarcoLagalla/marette_backend/wiki/Remove-TimeTable)
+* [Add OpeningDay](https://github.com/MarcoLagalla/marette_backend/wiki/Add-OpeningDay)
+* [Remove OpeningDay](https://github.com/MarcoLagalla/marette_backend/wiki/Remove-OpeningDay)
+* [Add TimeInterval](https://github.com/MarcoLagalla/marette_backend/wiki/Add-TimeInterval)
+* [Remove TimeInterval](https://github.com/MarcoLagalla/marette_backend/wiki/Remove-TimeInterval)
+
+
 # Product
 ***
 ## v1
