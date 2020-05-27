@@ -1,7 +1,7 @@
 | Name            | Add OpeningDay |
 |-----------------|------------------------------------------|
 | Description     |  Create an opening day      |
-| URL             |  _api/v1/webapp/estaurant/`<int:id>`/opening/day/add_          |
+| URL             |  _api/v1/webapp/restaurant/`<int:id>`/opening/day/add_          |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsBusiness |
 
