@@ -88,3 +88,5 @@ Here the documentation for APIs, organized by Django Applications.
 * [DISCOUNT_TYPES_CHOICES](https://github.com/MarcoLagalla/marette_backend/wiki/DISCOUNT_TYPES_CHOICES)
 * [RESTAURANT_COMPONENTS](https://github.com/MarcoLagalla/marette_backend/wiki/RESTAURANT_COMPONENTS)
 * [RESTAURANT_CATEGORY](https://github.com/MarcoLagalla/marette_backend/wiki/RESTAURANT_CATEGORY)
+* [DAYS](https://github.com/MarcoLagalla/marette_backend/wiki/DAYS)
+* [HOURS](https://github.com/MarcoLagalla/marette_backend/wiki/HOURS)
