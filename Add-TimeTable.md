@@ -1,7 +1,7 @@
 | Name            | Add TimeTable                |
 |-----------------|------------------------------------------|
 | Description     |  Create a timetable for opening days      |
-| URL             |  _api/v1/webapp/estaurant/`<int:id>`/opening/add_          |
+| URL             |  _api/v1/webapp/restaurant/`<int:id>`/opening/add_          |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsBusiness |
 
