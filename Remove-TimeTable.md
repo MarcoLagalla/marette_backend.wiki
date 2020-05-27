@@ -1,7 +1,7 @@
 | Name            | Remove TimeTable                |
 |-----------------|------------------------------------------|
 | Description     |  Delete the timetable for the given restaurant      |
-| URL             |  _api/v1/webapp/estaurant/`<int:id>`/opening/delete_          |
+| URL             |  _api/v1/webapp/restaurant/`<int:id>`/opening/delete_          |
 | Allowed methods |  POST                                    |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  IsBusiness |
 
