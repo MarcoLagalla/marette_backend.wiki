@@ -41,7 +41,7 @@ Here the documentation for APIs, organized by Django Applications.
 * [Remove OpeningDay](https://github.com/MarcoLagalla/marette_backend/wiki/Remove-OpeningDay)
 * [Add TimeInterval](https://github.com/MarcoLagalla/marette_backend/wiki/Add-TimeInterval)
 * [Remove TimeInterval](https://github.com/MarcoLagalla/marette_backend/wiki/Remove-TimeInterval)
-
+* [Show TimeTable](https://github.com/MarcoLagalla/marette_backend/wiki/Show-TimeTable)
 
 # Product
 ***
