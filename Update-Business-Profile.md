@@ -23,6 +23,9 @@ Performs an update of the updatable fields for the business's profile.
 |`n_civ`| string | yes| yes |  |
 |`cap`| string | yes| yes | valid cap (5 digits) |
 |`phone`| numeric | yes| yes | valid phone number |
+|`first_name`| string | no | yes |  |
+|`last_name`| string | no | yes |  |
+|`birth_date`| string_date| no| yes | valid birth date |
 
 **Authorization token is needed**
 
