@@ -18,6 +18,9 @@ Performs an update of the updatable fields for the customer's profile.
 |-------|------|----------|--------|----------|
 |`avatar`| image | no | no | |
 |`phone`| numeric | yes| yes | valid phone number |
+|`first_name`| string | no | yes |  |
+|`last_name`| string | no | yes |  |
+|`birth_date`| string_date| no| yes | valid birth date |
 
 **Authorization token is needed**
 
