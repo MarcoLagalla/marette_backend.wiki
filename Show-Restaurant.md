@@ -29,6 +29,16 @@ Anyone can retrieve the details.
     "restaurant_number": "+390131887693",
     "p_iva": "11359591002",
     "restaurant_rank": 5,
+    "restaurant_category": [
+        {
+            "id": 1,
+            "category_name": "Pizzeria"
+        },
+        {
+            "id": 2,
+            "category_name": "Mensa"
+        }
+    ],
     "discounts": [
         {
             "id": 1,
