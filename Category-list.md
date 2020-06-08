@@ -24,8 +24,12 @@ Anyone can retrieve the details.
 
 ```
 
+If no category were been found return 
+```python
+[]
+```
+
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
 |`HTTP_200_OK`         | return category list  |
-|`HTTP_404_NOT_FOUND`  |        |
