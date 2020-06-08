@@ -1,7 +1,7 @@
 | Name            |  Search Restaurant                         |
 |-----------------|------------------------------------------|
 | Description     |  Search registered restaurant by query             |
-| URL             |  _api/v1/webapp/restaurant/category         |
+| URL             |  _api/v1/webapp/restaurant/queryset         |
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
