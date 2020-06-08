@@ -32,7 +32,7 @@ Allows registering a new business user.
         "n_civ": "22/B",
 	"cap": 15057,
 	"restaurant_number" : 0131868685,
-        "restaurant_category": [2, 1],
+        "restaurant_category": [1, 2],
         "p_iva": 0398493808 <-- must be valid (this is not)
 
       }
