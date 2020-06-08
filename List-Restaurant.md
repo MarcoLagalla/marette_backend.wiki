@@ -7,6 +7,10 @@
 
 ## GET
 Returns a sub list of the restaurant, other restaurant can be retrieved following the URL provided by paginator.
+| Field | Type | Required | Unique |Comments |
+|-------|------|----------|--------|---------|
+|`page_number`| numeric | no | no |(Optional)|
+|`page_size`| numeric | no | no |(Optional)|
 
 Anyone can retrieve the details.
 
