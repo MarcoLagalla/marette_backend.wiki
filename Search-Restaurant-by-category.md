@@ -47,7 +47,16 @@ Anyone can retrieve the details.
             "n_civ": 78,
             "cap": 27100,
             "restaurant_number": "+393110276102",
-            "restaurant_category": "Pizzeria",
+            "restaurant_category": [
+                {
+                    "id": 1,
+                    "category_name": "Pizzeria"
+                },
+                {
+                    "id": 2,
+                    "category_name": "Mensa"
+                }
+            ],
             "p_iva": "00859590531",
             "discounts": []
         }
