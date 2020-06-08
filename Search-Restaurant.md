@@ -16,7 +16,8 @@ Performing a search on the restaurant could be done in three ways:
 |-------|------|----------|--------|----------|
 |`query`| string| no | no| |
 |`city`| string | no| no |  |
-
+|`page_number`| numeric | no | no |(Optional)|
+|`page_size`| numeric | no | no |(Optional)|
 
 
 
