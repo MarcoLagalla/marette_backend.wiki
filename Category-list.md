@@ -27,5 +27,5 @@ Anyone can retrieve the details.
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
-|`HTTP_200_OK`         | return restaurant list  |
-|`HTTP_404_NOT_FOUND`  | user not found       |
+|`HTTP_200_OK`         | return category list  |
+|`HTTP_404_NOT_FOUND`  |        |
