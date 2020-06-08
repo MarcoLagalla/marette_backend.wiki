@@ -32,7 +32,16 @@ Anyone can retrieve the details.
             "restaurant_number": "+393110276102",
             "p_iva": "03419280960",
             "discounts": [],
-            "restaurant_category": "Tavola calda",
+            "restaurant_category": [
+                {
+                    "id": 1,
+                    "category_name": "Pizzeria"
+                },
+                {
+                    "id": 2,
+                    "category_name": "Mensa"
+                }
+            ],
             "restaurant_rank": 4
         },
      ]
