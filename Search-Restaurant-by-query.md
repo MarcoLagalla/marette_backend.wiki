@@ -11,11 +11,11 @@ Performing a search on the restaurant that are present on a specific category.
 
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
+|`query`| string| no | no| |
+|`city`| string | no| no |  |
 |`restaurant_category`| string| yes | no| |
 |`page_number`| numeric | no | no |(Optional)|
 |`page_size`| numeric | no | no |(Optional)|
-
-
 
 
 Example of get request
@@ -34,6 +34,8 @@ Anyone can retrieve the details.
     "previous": null,
     "next": null,
     "last": 1,
+    "page_size": 1,
+    "page_number": 1,
     "results": [
         {
             "id": 4,
