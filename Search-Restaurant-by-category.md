@@ -12,6 +12,8 @@ Performing a search on the restaurant that are present on a specific category.
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
 |`restaurant_category`| string| yes | no| |
+|`page_number`| numeric | no | no |(Optional)|
+|`page_size`| numeric | no | no |(Optional)|
 
 
 
