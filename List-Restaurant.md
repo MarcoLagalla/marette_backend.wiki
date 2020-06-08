@@ -13,10 +13,10 @@ Anyone can retrieve the details.
 ```python
 
   {
-    "first": null,
+    "first": 1,
     "previous": null,
     "next": null,
-    "last": null,
+    "last": 1,
     "results": [
         {
             "id": 1,
