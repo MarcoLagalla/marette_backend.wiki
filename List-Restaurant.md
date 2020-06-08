@@ -21,6 +21,8 @@ Anyone can retrieve the details.
     "previous": null,
     "next": null,
     "last": 1,
+    "page_size": 10,
+    "page_number": 1,
     "results": [
         {
             "id": 1,
