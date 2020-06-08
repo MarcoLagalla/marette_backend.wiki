@@ -27,6 +27,7 @@ Here the documentation for APIs, organized by Django Applications.
 * [Search Restaurant](https://github.com/MarcoLagalla/marette_backend/wiki/Search-Restaurant)
 * [Search Restaurant by category](https://github.com/MarcoLagalla/marette_backend/wiki/Search-Restaurant-by-category)
 * [Vote Restaurant](https://github.com/MarcoLagalla/marette_backend/wiki/Vote-Restaurant)
+* [Category List](https://github.com/MarcoLagalla/marette_backend/wiki/Category-list)
 
 ### RestaurantDiscounts
 * [Add RestaurantDiscounts](https://github.com/MarcoLagalla/marette_backend/wiki/Add-RestaurantDiscounts)
