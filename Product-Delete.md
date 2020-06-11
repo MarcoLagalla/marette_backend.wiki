@@ -1,4 +1,4 @@
-| Name            | Product Detail                           |
+| Name            | Product Delete                           |
 |-----------------|------------------------------------------|
 | Description     |  Delete this product from db             |
 | URL             |  _restaurant/`<int:id>`/products/`<int:p_id>`/delete_|
