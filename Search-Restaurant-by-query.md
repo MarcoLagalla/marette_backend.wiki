@@ -72,6 +72,16 @@ Anyone can retrieve the details.
 }
 ```
 
+If no param are specified 
+```python
+{
+    "error": [
+        "Nessun Ristorante trovato secondo i filtri specificati."
+    ]
+}
+```
+
+
 ## Return codes
 | Status               | Description          |
 |----------------------|----------------------|
