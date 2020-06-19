@@ -5,6 +5,12 @@
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
+
+|Parameter | Type    | Description                 |
+|----------|---------|---------------------------- |
+|`<int:page_number>`| integer | number of page (Optional) |
+|`<int:page_size>`| integer | number of restaurant to return (Optional) |
+
 ## GET
 ***
 Performing a search on the restaurant that are present on a specific category.
@@ -15,8 +21,7 @@ Performing a search on the restaurant that are present on a specific category.
 |`city`| string | no| no | (Optional) |
 |`restaurant_category`| string| yes | no|(Optional) |
 |`aperto_ora`| 1 | no| no | (Optional) |
-|`page_number`| numeric | no | no |(Optional)|
-|`page_size`| numeric | no | no |(Optional)|
+
 
 
 Example of get request
