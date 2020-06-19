@@ -6,6 +6,8 @@
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
 
+## Params
+
 |Parameter | Type    | Description                 |
 |----------|---------|---------------------------- |
 |`<int:page_number>`| integer | number of page (Optional) |
