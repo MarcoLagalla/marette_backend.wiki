@@ -14,8 +14,8 @@ Performing a search on the restaurant could be done in three ways:
 
 | Field | Type | Required | Unique | Comments |
 |-------|------|----------|--------|----------|
-|`query`| string| no | no| |
-|`city`| string | no| no |  |
+|`query`| string| no | no| (Optional)|
+|`city`| string | no| no | (Optional) |
 |`page_number`| numeric | no | no |(Optional)|
 |`page_size`| numeric | no | no |(Optional)|
 
