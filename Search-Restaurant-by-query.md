@@ -14,6 +14,7 @@ Performing a search on the restaurant that are present on a specific category.
 |`query`| string| no | no|(Optional) |
 |`city`| string | no| no | (Optional) |
 |`restaurant_category`| string| yes | no|(Optional) |
+|`aperto_ora`| 1 | no| no | (Optional) |
 |`page_number`| numeric | no | no |(Optional)|
 |`page_size`| numeric | no | no |(Optional)|
 
@@ -21,7 +22,12 @@ Performing a search on the restaurant that are present on a specific category.
 Example of get request
 ```python
 { 
-	"restaurant_category": "Pizzeria"
+	"page_size":1,
+	"page_number":1,
+	"restaurant_name": "bella napoli",
+	"restaurant_city": "Milano",
+	"restaurant_category": "Pizzeria",
+	"aperto_ora": 1
 }
 
 ```
