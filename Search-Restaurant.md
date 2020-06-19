@@ -5,6 +5,14 @@
 | Allowed methods |  GET                          |
 | [Authorizations](https://github.com/MarcoLagalla/marette_backend/wiki/Authorizations)|  GET (AllowAny)|
 
+## Params
+
+|Parameter | Type    | Description                 |
+|----------|---------|---------------------------- |
+|`<int:page_number>`| integer | number of page (Optional) |
+|`<int:page_size>`| integer | number of restaurant to return (Optional) |
+
+
 ## GET
 ***
 Performing a search on the restaurant could be done in three ways:
