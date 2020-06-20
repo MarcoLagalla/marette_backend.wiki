@@ -23,7 +23,7 @@ Performing a search on the restaurant that are present on a specific category.
 |`city`| string | no| no | (Optional) |
 |`restaurant_category`| string| yes | no|(Optional) |
 |`aperto_ora`| 1 | no| no | (Optional) |
-
+|`apre_alle`| 1 | no| no | (Optional)  NOT IMPLEMENTED |
 
 
 Example of get request
