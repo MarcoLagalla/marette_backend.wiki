@@ -95,4 +95,3 @@ If no restaurant are present, returns:
 |----------------------|----------------------|
 |`HTTP_200_OK`         | return restaurant list  |
 |`HTTP_404_NOT_FOUND`  | restaurant not found       |
-|`HTTP_400_BAD_REQUEST` |if no category are specified as filter|
