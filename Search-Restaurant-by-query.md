@@ -21,7 +21,7 @@ Performing a search on the restaurant that are present on a specific category.
 |-------|------|----------|--------|----------|
 |`restaurant_name`| string| no | no|(Optional) |
 |`restaurant_city`| string | no| no | (Optional) |
-|`restaurant_category`| string| yes | no|(Optional) |
+|`restaurant_category`| string| no| no|(Optional) |
 |`aperto_ora`| 1 | no| no | (Optional) |
 |`apre_alle`| 1 | no| no | (Optional)  NOT IMPLEMENTED |
 
