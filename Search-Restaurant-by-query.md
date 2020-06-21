@@ -79,7 +79,8 @@ Anyone can retrieve the details.
 }
 ```
 
-If no param are specified 
+If no param are specified, return the lists of all available restaurants.
+If no restaurant are present, returns:
 ```python
 {
     "error": [
