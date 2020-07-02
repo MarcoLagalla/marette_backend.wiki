@@ -18,7 +18,7 @@ Only the logged owner can make this request.
 ### Fields
 | Name | Type | Required | Unique | Description |
 |----------|---------|---------|----------|--------------|
-|`image`| File | ye | no | |
+|`image`| File | yes | no | |
 |`name`| str | yes| no |  |
 |`description`| str| no | no |  |
 
